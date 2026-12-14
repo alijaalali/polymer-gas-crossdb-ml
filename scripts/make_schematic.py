@@ -29,20 +29,26 @@ def box(xy, w, h, text, fc, ec="black", fontsize=11, fontweight="bold", textcolo
 
 
 # FancyBboxPatch's own pad=0.3 inflates each box's VISIBLE rendered edge by
-# 0.3 data units beyond the nominal (x, y, w, h) rectangle that arrow
-# endpoints below are computed from. This figure's figsize exactly matches
-# its xlim/ylim span (14.8 in <-> 14.8 data units, 12.2 in <-> 12.2 data
-# units), so 1 data unit = 1 inch = 72 points exactly, and the extra shrink
-# needed for an arrow to stop precisely at a box's true visible edge --
-# rather than overshoot into its interior -- is exactly 0.3*72 = 21.6 points.
-PAD_PTS = 0.3 * 72
+# 0.3 data units beyond the nominal (x, y, w, h) rectangle. Earlier attempts
+# tried to compensate for this purely with FancyArrowPatch's shrinkA/shrinkB
+# (a fixed pullback in POINTS along the rendered path), but for a curved
+# ("arc3,rad=...") connection that pullback is along the curve's tangent at
+# the endpoint, not straight toward/away from the box -- so a shrink tuned
+# for a straight vertical arrow either undershoots (arrow doesn't reach the
+# box) or overshoots (arrow enters the box) once curvature is involved. The
+# robust fix is to never rely on shrink for this: every endpoint below that
+# touches a box edge is offset by exactly PAD in the correct axis-aligned
+# direction (+PAD above a top edge, -PAD below a bottom edge) so the point
+# itself already sits on the box's true visible surface; shrinkA/shrinkB are
+# then just a small, fixed cosmetic gap (a few points), not load-bearing.
+PAD = 0.3
 
 
 def arrow(p0, p1, color=GRAY, lw=2.4, connectionstyle="arc3,rad=0.0"):
     a = FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=22,
                          linewidth=lw, color=color, zorder=5,
                          connectionstyle=connectionstyle,
-                         shrinkA=PAD_PTS + 2, shrinkB=PAD_PTS + 2)
+                         shrinkA=3, shrinkB=3)
     ax.add_patch(a)
 
 
@@ -75,8 +81,8 @@ _, _, w5, h5, cx5, cy5 = box((7.9, y_row2), 5.6, h2b,
             "Evaluate on the\nreal external holdout",
             GRAY2, fontsize=15)
 
-arrow((cx2, cy1 - h1 / 2), (cx4 + 0.5, cy4 + h4 / 2 + 0.05), connectionstyle="arc3,rad=0.12")
-arrow((cx2, cy1 - h1 / 2), (cx5 - 0.5, cy5 + h5 / 2 + 0.05), connectionstyle="arc3,rad=-0.12")
+arrow((cx2, cy1 - h1 / 2 - PAD), (cx4 + 0.5, cy4 + h4 / 2 + PAD), connectionstyle="arc3,rad=0.12")
+arrow((cx2, cy1 - h1 / 2 - PAD), (cx5 - 0.5, cy5 + h5 / 2 + PAD), connectionstyle="arc3,rad=-0.12")
 
 # ---- Row 3: results ----
 y_row3 = 5.05
@@ -88,8 +94,8 @@ _, _, w7, h7, cx7, cy7 = box((7.9, y_row3), 5.6, h3b,
                "R² = 0.26–0.80\n(several models go negative)",
                RED, fontsize=16)
 
-arrow((cx4, cy4 - h4 / 2), (cx6, cy6 + h6 / 2))
-arrow((cx5, cy5 - h5 / 2), (cx7, cy7 + h7 / 2))
+arrow((cx4, cy4 - h4 / 2 - PAD), (cx6, cy6 + h6 / 2 + PAD))
+arrow((cx5, cy5 - h5 / 2 - PAD), (cx7, cy7 + h7 / 2 + PAD))
 
 # ---- Converge to gap box ----
 y_gold = 2.65
@@ -98,8 +104,8 @@ _, _, w8, h8, cx8, cy8 = box((3.5, y_gold), 7.0, h8b,
             "A real, gas-dependent generalization gap\n(confirmed by 3 independent within-Dataset-A splits)",
             GOLD, fontsize=15)
 
-arrow((cx6, cy6 - h6 / 2), (cx8 - 1.3, cy8 + h8 / 2 + 0.05), connectionstyle="arc3,rad=0.1")
-arrow((cx7, cy7 - h7 / 2), (cx8 + 1.3, cy8 + h8 / 2 + 0.05), connectionstyle="arc3,rad=-0.1")
+arrow((cx6, cy6 - h6 / 2 - PAD), (cx8 - 1.3, cy8 + h8 / 2 + PAD), connectionstyle="arc3,rad=0.1")
+arrow((cx7, cy7 - h7 / 2 - PAD), (cx8 + 1.3, cy8 + h8 / 2 + PAD), connectionstyle="arc3,rad=-0.1")
 
 # ---- Bottom row: three mechanism boxes ----
 y_row4 = 0.15
@@ -114,9 +120,9 @@ _, _, w11, h11, cx11, cy11 = box((9.9, y_row4), 3.9, h4b,
            "Uncertainty miscalibrated:\nRF ensemble overconfident,\nGPR conservative but safe",
            DARKBLUE, fontsize=14, fontweight="bold")
 
-arrow((cx8 - 1.8, cy8 - h8 / 2), (cx9, cy9 + h9 / 2 + 0.15), connectionstyle="arc3,rad=0.12")
-arrow((cx8, cy8 - h8 / 2), (cx10, cy10 + h10 / 2 + 0.15))
-arrow((cx8 + 1.8, cy8 - h8 / 2), (cx11, cy11 + h11 / 2 + 0.15), connectionstyle="arc3,rad=-0.12")
+arrow((cx8 - 1.8, cy8 - h8 / 2 - PAD), (cx9, cy9 + h9 / 2 + PAD), connectionstyle="arc3,rad=0.12")
+arrow((cx8, cy8 - h8 / 2 - PAD), (cx10, cy10 + h10 / 2 + PAD))
+arrow((cx8 + 1.8, cy8 - h8 / 2 - PAD), (cx11, cy11 + h11 / 2 + PAD), connectionstyle="arc3,rad=-0.12")
 
 fig.tight_layout()
 fig.savefig("figures/schematic_overview.png", dpi=300, bbox_inches="tight")
