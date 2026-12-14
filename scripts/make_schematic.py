@@ -3,9 +3,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-fig, ax = plt.subplots(figsize=(14, 10))
+fig, ax = plt.subplots(figsize=(14, 11.5))
 ax.set_xlim(0, 14)
-ax.set_ylim(0, 10)
+ax.set_ylim(0, 11.5)
 ax.axis("off")
 
 BLUE = "#2b6cb0"
@@ -35,57 +35,73 @@ def arrow(p0, p1, color=GRAY, lw=2.4, connectionstyle="arc3,rad=0.0"):
     ax.add_patch(a)
 
 
-# ---- Row 1: three independent setup boxes, well separated ----
-_, _, w1, h1, cx1, cy1 = box((0.3, 8.1), 3.8, 1.3,
+# Note: FancyBboxPatch's "pad=0.3" inflates the VISIBLE, rendered box by 0.3
+# data units beyond the nominal (x, y, w, h) rectangle on every side -- so two
+# vertically stacked boxes only have a visible gap if their nominal y-gap
+# exceeds 0.6 (0.3 from each box's own pad). All row heights/gaps below are
+# chosen with that inflation already accounted for (nominal gap >= 1.0 target).
+
+# ---- Row 1 (top): three independent setup boxes ----
+y_row1 = 9.65
+h1 = 1.5
+_, _, w1, h1, cx1, cy1 = box((0.3, y_row1), 3.8, h1,
              "Dataset A (training)\n778 rows, 202 sources\n6 gases, 1946–2018",
-             BLUE, fontsize=11)
-_, _, w2, h2, cx2, cy2 = box((5.1, 8.1), 3.8, 1.3,
+             BLUE, fontsize=14)
+_, _, w2, h2, cx2, cy2 = box((5.1, y_row1), 3.8, h1,
                "18 ML model families\n(fingerprint + descriptor\nfeatures)",
-               GRAY, fontsize=11)
-_, _, w3, h3, cx3, cy3 = box((9.9, 8.1), 3.8, 1.3,
+               GRAY, fontsize=14)
+_, _, w3, h3, cx3, cy3 = box((9.9, y_row1), 3.8, h1,
                 "External literature holdout\n194 rows, 22 papers\n2019–2025, overlap-screened",
-                RED, fontsize=11)
+                RED, fontsize=14)
 
 # ---- Row 2: the two validation routes ----
-_, _, w4, h4, cx4, cy4 = box((0.5, 6.0), 5.6, 1.1,
+y_row2 = 7.35
+h2b = 1.3
+_, _, w4, h4, cx4, cy4 = box((0.5, y_row2), 5.6, h2b,
            "5-fold cross-validation\nwithin Dataset A",
-           GRAY2, fontsize=12)
-_, _, w5, h5, cx5, cy5 = box((7.9, 6.0), 5.6, 1.1,
+           GRAY2, fontsize=15)
+_, _, w5, h5, cx5, cy5 = box((7.9, y_row2), 5.6, h2b,
             "Evaluate on the\nreal external holdout",
-            GRAY2, fontsize=12)
+            GRAY2, fontsize=15)
 
-arrow((cx2, cy2 - h2 / 2), (cx4 + 0.5, cy4 + h4 / 2 + 0.05), connectionstyle="arc3,rad=0.12")
-arrow((cx2, cy2 - h2 / 2), (cx5 - 0.5, cy5 + h5 / 2 + 0.05), connectionstyle="arc3,rad=-0.12")
+arrow((cx2, cy1 - h1 / 2), (cx4 + 0.5, cy4 + h4 / 2 + 0.05), connectionstyle="arc3,rad=0.12")
+arrow((cx2, cy1 - h1 / 2), (cx5 - 0.5, cy5 + h5 / 2 + 0.05), connectionstyle="arc3,rad=-0.12")
 
 # ---- Row 3: results ----
-_, _, w6, h6, cx6, cy6 = box((0.5, 4.0), 5.6, 1.1,
+y_row3 = 5.05
+h3b = 1.3
+_, _, w6, h6, cx6, cy6 = box((0.5, y_row3), 5.6, h3b,
               "R² = 0.73–0.84\n(looks like it works)",
-              GREEN, fontsize=13)
-_, _, w7, h7, cx7, cy7 = box((7.9, 4.0), 5.6, 1.1,
+              GREEN, fontsize=16)
+_, _, w7, h7, cx7, cy7 = box((7.9, y_row3), 5.6, h3b,
                "R² = 0.26–0.80\n(several models go negative)",
-               RED, fontsize=13)
+               RED, fontsize=16)
 
 arrow((cx4, cy4 - h4 / 2), (cx6, cy6 + h6 / 2))
 arrow((cx5, cy5 - h5 / 2), (cx7, cy7 + h7 / 2))
 
 # ---- Converge to gap box ----
-_, _, w8, h8, cx8, cy8 = box((3.5, 2.3), 7.0, 1.2,
+y_gold = 2.65
+h8b = 1.4
+_, _, w8, h8, cx8, cy8 = box((3.5, y_gold), 7.0, h8b,
             "A real, gas-dependent generalization gap\n(confirmed by 3 independent within-Dataset-A splits)",
-            GOLD, fontsize=13)
+            GOLD, fontsize=15)
 
 arrow((cx6, cy6 - h6 / 2), (cx8 - 1.3, cy8 + h8 / 2 + 0.05), connectionstyle="arc3,rad=0.1")
 arrow((cx7, cy7 - h7 / 2), (cx8 + 1.3, cy8 + h8 / 2 + 0.05), connectionstyle="arc3,rad=-0.1")
 
-# ---- Bottom row: three mechanism boxes, well separated ----
-_, _, w9, h9, cx9, cy9 = box((0.2, 0.15), 3.9, 1.25,
+# ---- Bottom row: three mechanism boxes ----
+y_row4 = 0.15
+h4b = 1.5
+_, _, w9, h9, cx9, cy9 = box((0.2, y_row4), 3.9, h4b,
            "CANAL fails: TPSA\nextrapolates outside\nDataset A's range",
-           DARKBLUE, fontsize=10.5, fontweight="normal")
-_, _, w10, h10, cx10, cy10 = box((5.05, 0.15), 3.9, 1.25,
+           DARKBLUE, fontsize=14, fontweight="bold")
+_, _, w10, h10, cx10, cy10 = box((5.05, y_row4), 3.9, h4b,
            "Tröger's-base fails:\ncrosslinked network\ninvisible to 2D descriptors",
-           DARKBLUE, fontsize=10.5, fontweight="normal")
-_, _, w11, h11, cx11, cy11 = box((9.9, 0.15), 3.9, 1.25,
+           DARKBLUE, fontsize=14, fontweight="bold")
+_, _, w11, h11, cx11, cy11 = box((9.9, y_row4), 3.9, h4b,
            "Uncertainty miscalibrated:\nRF ensemble overconfident,\nGPR conservative but safe",
-           DARKBLUE, fontsize=10.5, fontweight="normal")
+           DARKBLUE, fontsize=14, fontweight="bold")
 
 arrow((cx8 - 1.8, cy8 - h8 / 2), (cx9, cy9 + h9 / 2 + 0.15), connectionstyle="arc3,rad=0.12")
 arrow((cx8, cy8 - h8 / 2), (cx10, cy10 + h10 / 2 + 0.15))
