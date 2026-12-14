@@ -54,15 +54,21 @@ def main():
     reducer = umap.UMAP(n_components=2, random_state=0)
     results['UMAP'] = reducer.fit_transform(X_all)
 
-    fig, axes = plt.subplots(1, 3, figsize=(18, 6))
+    fig = plt.figure(figsize=(13, 12))
+    gs = fig.add_gridspec(2, 4)
+    ax_pca = fig.add_subplot(gs[0, 0:2])
+    ax_tsne = fig.add_subplot(gs[0, 2:4])
+    ax_umap = fig.add_subplot(gs[1, 1:3])
+    axes = [ax_pca, ax_tsne, ax_umap]
     for ax, (method, coords) in zip(axes, results.items()):
         for lab, color in [('Dataset A (training)', 'tab:blue'), ('Literature holdout (novel)', 'tab:red')]:
             m = labels == lab
-            ax.scatter(coords[m, 0], coords[m, 1], s=8, alpha=0.5, label=lab, color=color)
-        ax.set_title(method)
-        ax.set_xlabel(f'{method} 1')
-        ax.set_ylabel(f'{method} 2')
-    axes[0].legend(markerscale=2, fontsize=9)
+            ax.scatter(coords[m, 0], coords[m, 1], s=16, alpha=0.5, label=lab, color=color)
+        ax.set_title(method, fontsize=14)
+        ax.set_xlabel(f'{method} 1', fontsize=12)
+        ax.set_ylabel(f'{method} 2', fontsize=12)
+        ax.tick_params(labelsize=11)
+    axes[0].legend(markerscale=2, fontsize=11)
     plt.tight_layout()
     plt.savefig('figures/representation_train_vs_holdout.png', dpi=200)
     print('wrote figures/representation_train_vs_holdout.png')

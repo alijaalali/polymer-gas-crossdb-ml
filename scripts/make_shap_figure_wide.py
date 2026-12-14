@@ -32,19 +32,26 @@ for name, target in ranked:
     names.append(name)
 
 rng = np.random.default_rng(0)
-fig, ax = plt.subplots(figsize=(16, 7))
+fig, ax = plt.subplots(figsize=(16, 8))
 y_positions = np.arange(len(names))[::-1]
+vmax = np.max(np.abs(sv[:, col_idx]))
+sc = None
 for ypos, j, name in zip(y_positions, col_idx, names):
     vals = sv[:, j]
     jitter = rng.uniform(-0.32, 0.32, size=len(vals))
-    ax.scatter(vals, ypos + jitter, s=16, alpha=0.55, color="tab:blue", edgecolors="none")
+    sc = ax.scatter(vals, ypos + jitter, c=vals, cmap="coolwarm", vmin=-vmax, vmax=vmax,
+                     s=22, alpha=0.75, edgecolors="none")
 
 ax.axvline(0, color="gray", linewidth=0.8)
 ax.set_yticks(y_positions)
-ax.set_yticklabels(names, fontsize=11)
-ax.set_xlabel("SHAP value (impact on model output)", fontsize=13)
+ax.set_yticklabels(names, fontsize=13)
+ax.set_xlabel("SHAP value (impact on model output)", fontsize=15)
+ax.tick_params(axis="x", labelsize=13)
 ax.set_title(f"SHAP feature attribution, {GAS.replace('CO2','CO$_2$').replace('CH4','CH$_4$')}, "
-             "gradient-boosting model on RDKit descriptors, external holdout", fontsize=12)
+             "gradient-boosting model on RDKit descriptors, external holdout", fontsize=14)
+cb = fig.colorbar(sc, ax=ax, pad=0.01)
+cb.set_label("SHAP value", fontsize=13)
+cb.ax.tick_params(labelsize=11)
 fig.tight_layout()
 fig.savefig(f"figures/shap_summary_{GAS}.png", dpi=300)
 print(f"wrote figures/shap_summary_{GAS}.png")

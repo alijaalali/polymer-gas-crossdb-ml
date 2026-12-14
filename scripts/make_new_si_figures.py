@@ -58,16 +58,17 @@ for col, gas in enumerate(["CO2", "N2"]):
     ax = axes[0, col]
     im = ax.imshow(grid, cmap="RdYlGn", vmin=-0.4, vmax=0.4)
     ax.set_xticks(range(len(n_est_vals)))
-    ax.set_xticklabels(n_est_vals)
+    ax.set_xticklabels(n_est_vals, fontsize=13)
     ax.set_yticks(range(len(depth_vals)))
-    ax.set_yticklabels([str(x) for x in depth_vals])
-    ax.set_xlabel("n_estimators")
-    ax.set_ylabel("max_depth")
-    ax.set_title(f"RandomForest, {GASLABEL[gas]}", fontsize=13)
+    ax.set_yticklabels([str(x) for x in depth_vals], fontsize=13)
+    ax.set_xlabel("n_estimators", fontsize=14)
+    ax.set_ylabel("max_depth", fontsize=14)
+    ax.set_title(f"RandomForest, {GASLABEL[gas]}", fontsize=16)
     for i in range(len(depth_vals)):
         for j in range(len(n_est_vals)):
-            ax.text(j, i, "%.2f" % grid[i, j], ha="center", va="center", fontsize=8)
-    plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
+            ax.text(j, i, "%.2f" % grid[i, j], ha="center", va="center", fontsize=15, fontweight="bold")
+    cb = plt.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
+    cb.ax.tick_params(labelsize=12)
 
     # GradientBoosting: n_estimators x learning_rate
     gbm = hp[gas]["GradientBoosting"]
@@ -81,18 +82,19 @@ for col, gas in enumerate(["CO2", "N2"]):
     ax2 = axes[1, col]
     im2 = ax2.imshow(grid2, cmap="RdYlGn", vmin=-0.4, vmax=0.4)
     ax2.set_xticks(range(len(n_est_vals2)))
-    ax2.set_xticklabels(n_est_vals2)
+    ax2.set_xticklabels(n_est_vals2, fontsize=13)
     ax2.set_yticks(range(len(lr_vals)))
-    ax2.set_yticklabels([str(x) for x in lr_vals])
-    ax2.set_xlabel("n_estimators")
-    ax2.set_ylabel("learning_rate")
-    ax2.set_title(f"GradientBoosting, {GASLABEL[gas]}", fontsize=13)
+    ax2.set_yticklabels([str(x) for x in lr_vals], fontsize=13)
+    ax2.set_xlabel("n_estimators", fontsize=14)
+    ax2.set_ylabel("learning_rate", fontsize=14)
+    ax2.set_title(f"GradientBoosting, {GASLABEL[gas]}", fontsize=16)
     for i in range(len(lr_vals)):
         for j in range(len(n_est_vals2)):
-            ax2.text(j, i, "%.2f" % grid2[i, j], ha="center", va="center", fontsize=8)
-    plt.colorbar(im2, ax=ax2, fraction=0.046, pad=0.04)
+            ax2.text(j, i, "%.2f" % grid2[i, j], ha="center", va="center", fontsize=15, fontweight="bold")
+    cb2 = plt.colorbar(im2, ax=ax2, fraction=0.046, pad=0.04)
+    cb2.ax.tick_params(labelsize=12)
 
-fig.suptitle("External-holdout R$^2$ across hyperparameter grid (color = R$^2$)", fontsize=15)
+fig.suptitle("External-holdout R$^2$ across hyperparameter grid (color = R$^2$)", fontsize=18)
 fig.tight_layout()
 fig.savefig("figures/hyperparam_heatmaps.png", dpi=300)
 print("wrote figures/hyperparam_heatmaps.png")
