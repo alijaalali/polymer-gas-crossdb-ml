@@ -1,0 +1,57 @@
+# Cross-database generalization of machine-learning models for polymer gas-separation-membrane permeability
+
+Data and analysis code for the manuscript of the same theme: machine-learned
+models of polymer gas-separation permeability are benchmarked on a
+literature-overlap-screened external holdout, not only on a random split
+within one compiled database.
+
+## Data (`data/`)
+
+See `data/sources.md` for a full description of every file. In brief:
+
+- `barnett_datasetA_imputed_all.csv` + the two `barnett_datasetAX_*.csv`
+  files: the public training dataset (Yang et al., *Science Advances* 2022),
+  used as released, with its own license in `data/barnett_repo_LICENSE`.
+- `holdout_literature_extracted.csv` and
+  `holdout_literature_extracted_with_dupstatus.csv`: the out-of-lineage
+  literature holdout compiled for this study, with per-row source DOIs.
+- `datasetA_*_recomputed.csv`, `holdout_desc.csv`, `holdout_fing.csv`:
+  RDKit descriptor and Morgan-fingerprint features computed from the two
+  datasets' own SMILES.
+- Remaining files are intermediate or final results produced by the
+  scripts below.
+
+## Pipeline (`scripts/`)
+
+Run in roughly this order (each script reads from and writes to `data/`):
+
+1. `compute_datasetA_features.py`, `compute_holdout_features.py`,
+   `parse_multicomp.py` -- feature computation, including composition-
+   weighted feature averaging for blends/copolymers.
+2. `check_leakage.py` -- canonical-SMILES overlap check between the
+   holdout and Dataset A.
+3. `benchmark_models.py`, `benchmark_models_desc.py` -- the main 18-model
+   benchmark, fingerprint and descriptor features respectively.
+4. `bootstrap_benchmark.py` -- source-level cluster bootstrap (2,000
+   resamples) for 95% confidence intervals.
+5. `representation_analysis.py`, `subgroup_and_error_analysis.py`,
+   `shap_analysis.py`, `robustness_and_calibration.py`,
+   `dnn_ensemble_and_multitask.py`, `pareto_timing.py`,
+   `hyperparam_sensitivity.py`, `learning_curves.py`,
+   `committee_and_diagnostics.py`, `training_data_cleaning.py`,
+   `additional_validation_protocols.py` -- the full analysis suite
+   (distribution-shift representation analysis, subgroup/failure-mode
+   analysis, feature attribution, synthetic-noise robustness, uncertainty
+   calibration, a literature-matched DNN-ensemble baseline and multi-task
+   ablation, computational-cost/accuracy trade-off, hyperparameter
+   sensitivity, learning curves, a committee-model baseline and an
+   applicability-domain diagnostic, training-data influence cleaning, and
+   three additional within-training-set validation protocols).
+6. `make_figures.py`, `make_new_si_figures.py`, `make_schematic.py`,
+   `make_shap_figure_wide.py`, `make_si_holdout_table.py` -- figure and
+   table generation from the results produced above.
+
+## Software
+
+Python 3.10; RDKit; scikit-learn; XGBoost; LightGBM; CatBoost; SHAP;
+UMAP-learn; matplotlib; pandas; numpy. No commercial software was used.

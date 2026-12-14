@@ -1,0 +1,194 @@
+{
+  "CO2": {
+    "RandomForest": [
+      {
+        "n_estimators": 100,
+        "max_depth": null,
+        "R2": 0.15001587773564995
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "R2": 0.08589678018685509
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 20,
+        "R2": 0.14965565552092852
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": null,
+        "R2": 0.12625725384431075
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "R2": 0.09680153746466191
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 20,
+        "R2": 0.13022225813482224
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": null,
+        "R2": 0.1252402416228645
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 10,
+        "R2": 0.10324598954258268
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 20,
+        "R2": 0.1242943904800844
+      }
+    ],
+    "GradientBoosting": [
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.01,
+        "R2": -0.3347808047858003
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "R2": 0.262773229561055
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.2,
+        "R2": 0.33634599731067505
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.01,
+        "R2": 0.14033552682809836
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "R2": 0.29063607350243126
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.2,
+        "R2": 0.3195778720304432
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.01,
+        "R2": 0.2179757643911472
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.1,
+        "R2": 0.2760051642140374
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.2,
+        "R2": 0.2976181436820896
+      }
+    ]
+  },
+  "N2": {
+    "RandomForest": [
+      {
+        "n_estimators": 100,
+        "max_depth": null,
+        "R2": 0.4290154182710686
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 10,
+        "R2": 0.46284230661526626
+      },
+      {
+        "n_estimators": 100,
+        "max_depth": 20,
+        "R2": 0.44019025036866644
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": null,
+        "R2": 0.46123022989106854
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 10,
+        "R2": 0.4833949606832806
+      },
+      {
+        "n_estimators": 300,
+        "max_depth": 20,
+        "R2": 0.46472549118537354
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": null,
+        "R2": 0.4712118025246377
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 10,
+        "R2": 0.4889448545831342
+      },
+      {
+        "n_estimators": 600,
+        "max_depth": 20,
+        "R2": 0.47316378790446767
+      }
+    ],
+    "GradientBoosting": [
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.01,
+        "R2": 0.2738972263260434
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.1,
+        "R2": 0.4626922115045301
+      },
+      {
+        "n_estimators": 100,
+        "learning_rate": 0.2,
+        "R2": 0.41999473068951887
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.01,
+        "R2": 0.44435199819155
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.1,
+        "R2": 0.4413699569690449
+      },
+      {
+        "n_estimators": 300,
+        "learning_rate": 0.2,
+        "R2": 0.41659238774828955
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.01,
+        "R2": 0.4661658481337161
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.1,
+        "R2": 0.42986508559418835
+      },
+      {
+        "n_estimators": 600,
+        "learning_rate": 0.2,
+        "R2": 0.4183322905659872
+      }
+    ]
+  }
+}

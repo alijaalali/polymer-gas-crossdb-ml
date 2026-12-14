@@ -1,0 +1,122 @@
+{
+  "He": [
+    {
+      "Name": "P-5FPh (DBF-based polyimide)",
+      "abs_residual": 0.7608198879949613,
+      "y_true_log10": 2.59802407233419,
+      "y_pred_log10": 1.8372041843392286
+    },
+    {
+      "Name": "P-5FPh (DBF-based polyimide)",
+      "abs_residual": 0.6209802512310341,
+      "y_true_log10": 2.4581844355702627,
+      "y_pred_log10": 1.8372041843392286
+    },
+    {
+      "Name": "P-5FPh (DBF-based polyimide)",
+      "abs_residual": 0.5883300361590349,
+      "y_true_log10": 2.4255342204982635,
+      "y_pred_log10": 1.8372041843392286
+    }
+  ],
+  "H2": [
+    {
+      "Name": "TTA-75",
+      "abs_residual": 2.2044987617424314,
+      "y_true_log10": 4.193958978019187,
+      "y_pred_log10": 1.9894602162767554
+    },
+    {
+      "Name": "TTA-75",
+      "abs_residual": 2.1538044657344657,
+      "y_true_log10": 4.143264682011221,
+      "y_pred_log10": 1.9894602162767554
+    },
+    {
+      "Name": "PBI (Celazole)",
+      "abs_residual": 2.143547639183769,
+      "y_true_log10": -0.2839966563652008,
+      "y_pred_log10": 1.859550982818568
+    }
+  ],
+  "O2": [
+    {
+      "Name": "TB-airatmosphere",
+      "abs_residual": 2.1969899872463925,
+      "y_true_log10": 0.11394335230683678,
+      "y_pred_log10": 2.3109333395532294
+    },
+    {
+      "Name": "PIM-BM/TB-airatmosphere",
+      "abs_residual": 1.8297458943354692,
+      "y_true_log10": 0.3979400086720376,
+      "y_pred_log10": 2.2276859030075067
+    },
+    {
+      "Name": "XPIM-BM/TB(250C-10h)-measuredAtMinus20C",
+      "abs_residual": 1.6713834022402194,
+      "y_true_log10": 0.5563025007672873,
+      "y_pred_log10": 2.2276859030075067
+    }
+  ],
+  "N2": [
+    {
+      "Name": "PBI (Celazole)",
+      "abs_residual": 2.8394822436871627,
+      "y_true_log10": -2.6989700043360187,
+      "y_pred_log10": 0.14051223935114393
+    },
+    {
+      "Name": "PBI (Celazole)",
+      "abs_residual": 2.8394822436871627,
+      "y_true_log10": -2.6989700043360187,
+      "y_pred_log10": 0.14051223935114393
+    },
+    {
+      "Name": "TTA-75",
+      "abs_residual": 2.57707824747366,
+      "y_true_log10": 2.576341350205793,
+      "y_pred_log10": -0.0007368972678671703
+    }
+  ],
+  "CO2": [
+    {
+      "Name": "TTA-75",
+      "abs_residual": 3.1192343656280443,
+      "y_true_log10": 3.8777168008649765,
+      "y_pred_log10": 0.7584824352369323
+    },
+    {
+      "Name": "TTA-75",
+      "abs_residual": 3.0339092542613217,
+      "y_true_log10": 3.792391689498254,
+      "y_pred_log10": 0.7584824352369323
+    },
+    {
+      "Name": "TTA-75",
+      "abs_residual": 2.9438619231188365,
+      "y_true_log10": 3.7023443583557687,
+      "y_pred_log10": 0.7584824352369323
+    }
+  ],
+  "CH4": [
+    {
+      "Name": "PBI (Celazole)",
+      "abs_residual": 3.630511661439267,
+      "y_true_log10": -3.0,
+      "y_pred_log10": 0.6305116614392674
+    },
+    {
+      "Name": "PBI (Celazole)",
+      "abs_residual": 3.630511661439267,
+      "y_true_log10": -3.0,
+      "y_pred_log10": 0.6305116614392674
+    },
+    {
+      "Name": "XPIM-BM/TB(250C-10h)-measuredAtMinus20C",
+      "abs_residual": 3.1663787413612328,
+      "y_true_log10": -1.2218487496163564,
+      "y_pred_log10": 1.9445299917448762
+    }
+  ]
+}

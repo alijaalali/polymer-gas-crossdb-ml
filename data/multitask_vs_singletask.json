@@ -1,0 +1,44 @@
+{
+  "He": {
+    "multitask_R2": 0.5028852420871386,
+    "multitask_MAE": 0.3497552033896836,
+    "singletask_R2": 0.5320797189887884,
+    "singletask_MAE": 0.4002990104116224,
+    "n_train_complete_case": 175
+  },
+  "H2": {
+    "multitask_R2": 0.2981140117169775,
+    "multitask_MAE": 0.5495534793953746,
+    "singletask_R2": 0.25786891413837254,
+    "singletask_MAE": 0.5840572017643356,
+    "n_train_complete_case": 175
+  },
+  "O2": {
+    "multitask_R2": 0.33940239551613627,
+    "multitask_MAE": 0.6176864509621057,
+    "singletask_R2": 0.4692645223867026,
+    "singletask_MAE": 0.5626270110471989,
+    "n_train_complete_case": 175
+  },
+  "N2": {
+    "multitask_R2": 0.40892235659512954,
+    "multitask_MAE": 0.6789952012352628,
+    "singletask_R2": 0.5173493009631982,
+    "singletask_MAE": 0.5781811254369741,
+    "n_train_complete_case": 175
+  },
+  "CO2": {
+    "multitask_R2": 0.3605665705517327,
+    "multitask_MAE": 0.6586668954060457,
+    "singletask_R2": 0.4124643554591646,
+    "singletask_MAE": 0.6396279238895473,
+    "n_train_complete_case": 175
+  },
+  "CH4": {
+    "multitask_R2": 0.3400585912515729,
+    "multitask_MAE": 0.7568362952070301,
+    "singletask_R2": 0.44814104855513404,
+    "singletask_MAE": 0.6704489469080652,
+    "n_train_complete_case": 175
+  }
+}
