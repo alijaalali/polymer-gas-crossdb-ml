@@ -3,9 +3,9 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
 
-fig, ax = plt.subplots(figsize=(14, 11.5))
-ax.set_xlim(0, 14)
-ax.set_ylim(0, 11.5)
+fig, ax = plt.subplots(figsize=(14.8, 12.2))
+ax.set_xlim(-0.4, 14.4)
+ax.set_ylim(-0.4, 11.8)
 ax.axis("off")
 
 BLUE = "#2b6cb0"
@@ -29,9 +29,16 @@ def box(xy, w, h, text, fc, ec="black", fontsize=11, fontweight="bold", textcolo
 
 
 def arrow(p0, p1, color=GRAY, lw=2.4, connectionstyle="arc3,rad=0.0"):
+    # zorder=5 is deliberately ABOVE the box patches (zorder=3) and their text
+    # (zorder=4): FancyBboxPatch's own pad inflates each box's visible area by
+    # 0.3 data units beyond the nominal (x, y, w, h) rectangle the arrow
+    # endpoints are computed from, so an arrowhead that stops at the nominal
+    # box edge is actually drawn partway UNDER the box's true rendered face --
+    # invisible if the arrow is behind the box. Drawing arrows on top fixes
+    # this regardless of the exact endpoint/pad arithmetic.
     a = FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=22,
-                         linewidth=lw, color=color, zorder=2,
-                         connectionstyle=connectionstyle, shrinkA=4, shrinkB=4)
+                         linewidth=lw, color=color, zorder=5,
+                         connectionstyle=connectionstyle, shrinkA=8, shrinkB=8)
     ax.add_patch(a)
 
 
