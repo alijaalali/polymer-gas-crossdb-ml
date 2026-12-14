@@ -2,8 +2,8 @@
 Three additions requested after reviewing Salehi, Rahmani & Atashrouz, Int. J.
 Hydrogen Energy 48, 33260 (2023) ("CMIS" hydrogen-storage-in-MOFs paper):
 
-1. Per-gas train/holdout parity-plot data for the single best model (already
-   identified in RESULTS_SUMMARY.md section 2), using proper 5-fold
+1. Per-gas train/holdout parity-plot data for the single best model per gas,
+   using proper 5-fold
    out-of-fold CV predictions for the "train" series (not optimistic in-sample
    predictions) and the real external holdout for the "test" series.
 2. A Committee Machine Intelligence System (CMIS): a second-stage linear
@@ -268,8 +268,7 @@ def main():
         cm = committee_cmis(gas, X_train_fing, y_train, refs, X_test_fing, y_test)
         cmis_out[gas] = cm
         print(f'{gas} CMIS done: top5={cm["top5_models"]}, '
-              f'holdout R2={cm["external_holdout_metrics"]["R2"]:.3f} '
-              f'(best single model R2 for comparison in RESULTS_SUMMARY.md)', flush=True)
+              f'holdout R2={cm["external_holdout_metrics"]["R2"]:.3f}', flush=True)
 
         wl = leverage_williams(
             gas, X_train_desc, y_train, X_test_desc,

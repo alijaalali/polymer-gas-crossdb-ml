@@ -1,6 +1,6 @@
 # Cross-database generalization of machine-learning models for polymer gas-separation-membrane permeability
 
-Data and analysis code for the manuscript of the same theme: machine-learned
+Data and analysis code for this project: machine-learned
 models of polymer gas-separation permeability are benchmarked on a
 literature-overlap-screened external holdout, not only on a random split
 within one compiled database.

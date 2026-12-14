@@ -254,17 +254,17 @@ def fig_relative_deviation():
     one panel per gas -- adapted from the same diagnostic idea as Salehi/
     Rahmani/Atashrouz 2025 Fig. 9 (deviation vs. magnitude), but plotted as
     the SIGNED LOG10 RESIDUAL rather than a back-transformed linear-scale
-    percentage: this paper's targets span many orders of magnitude (unlike
+    percentage: these targets span many orders of magnitude (unlike
     the reference paper's bounded 0-10 wt% hydrogen storage), so a percentage
     deviation blows up without bound for the large, expected log-scale
-    misses this paper's whole thesis is about -- an earlier version of this
+    misses that matter most here -- an earlier version of this
     figure clipped that percentage to +/-100%, which hid the true error size
     behind an artificial wall of points pinned at the clip boundary and was
-    discarded as misleading. A signed log10 residual is already the paper's
-    own native, bounded, physically meaningful error unit (1.0 = a 10x miss),
-    and this view sharpens, continuously rather than via decile bins, this
-    paper's own existing finding that the low-permeability regime is the
-    worst-predicted for almost every gas (see RESULTS_SUMMARY.md section 4)."""
+    discarded as misleading. A signed log10 residual is already a
+    native, bounded, physically meaningful error unit (1.0 = a 10x miss),
+    and this view sharpens, continuously rather than via decile bins, the
+    existing finding that the low-permeability regime is the
+    worst-predicted for almost every gas."""
     parity = json.load(open('data/parity_data.json'))
     fig, axes = plt.subplots(3, 2, figsize=(11, 16))
     for ax, gas in zip(axes.flat, GASES):

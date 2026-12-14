@@ -3,11 +3,11 @@ Training-data leverage/influence check on Dataset A itself, inspired by
 Jafari/Salehi/Castro Dominguez, J. Membr. Sci. 760, 126184 (2026), who
 actively flag-and-remove high-leverage/high-residual TRAINING records and
 refit, reporting a real before/after improvement. This is a distinct
-question from this paper's own holdout applicability-domain diagnostic
+question from the holdout applicability-domain diagnostic used elsewhere
 (scripts/committee_and_diagnostics.py's leverage_williams): that diagnostic
 asks whether a HOLDOUT point is inside the training domain, and is never
-used to remove holdout points (the whole point of this paper is to show the
-model fails on them). This script instead asks whether Dataset A's own
+used to remove holdout points (the goal there is to show where the
+model fails, not to hide it). This script instead asks whether Dataset A's own
 TRAINING data has a handful of disproportionately influential records worth
 flagging -- the external holdout is never touched by this cleaning step,
 only used, unchanged, to re-evaluate the refit model.

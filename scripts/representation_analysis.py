@@ -3,8 +3,8 @@ Representation/latent-space analysis: PCA, t-SNE, UMAP projections of the Morgan
 fingerprint feature space, colored by (a) training (Dataset A) vs. the real external
 literature holdout, to visually confirm whether holdout generalization failure
 correlates with feature-space distance -- the diagnostic Li et al. 2023 (npj Comp.
-Mater.) used for Materials Project 2018->2021 drift, applied here to this paper's
-own cross-database polymer test.
+Mater.) used for Materials Project 2018->2021 drift, applied here to this
+cross-database polymer test.
 """
 import sys
 import numpy as np

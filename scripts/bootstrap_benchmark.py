@@ -1,6 +1,7 @@
 """
 Source-level cluster bootstrap (resampling Dataset A's own literature References,
-not individual rows -- pseudo-replication guard, per MANUSCRIPT_GUIDELINES.md S7)
+not individual rows -- a pseudo-replication guard, since multiple rows often
+share the same literature source)
 for confidence intervals on each model's external-holdout performance.
 
 For each of N_RESAMPLES bootstrap draws: resample Dataset A's unique References

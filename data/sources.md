@@ -26,8 +26,8 @@
   Morgan-fingerprint features computed from the holdout set's own SMILES.
 
 - `dataset_A_reference_list.txt`: the 202 unique literature references in
-  Dataset A, used for the literature-overlap screen described in the
-  manuscript.
+  Dataset A, used for the literature-overlap screen described in
+  `sources.md` and implemented in the pipeline scripts.
 
 - Datasets B, C, and D from the Barnett/Yang repository (hypothetical
   polymer SMILES for virtual screening, no measured permeability labels)
