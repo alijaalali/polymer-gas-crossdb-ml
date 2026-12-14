@@ -28,17 +28,21 @@ def box(xy, w, h, text, fc, ec="black", fontsize=11, fontweight="bold", textcolo
     return (x, y, w, h, x + w / 2, y + h / 2)
 
 
+# FancyBboxPatch's own pad=0.3 inflates each box's VISIBLE rendered edge by
+# 0.3 data units beyond the nominal (x, y, w, h) rectangle that arrow
+# endpoints below are computed from. This figure's figsize exactly matches
+# its xlim/ylim span (14.8 in <-> 14.8 data units, 12.2 in <-> 12.2 data
+# units), so 1 data unit = 1 inch = 72 points exactly, and the extra shrink
+# needed for an arrow to stop precisely at a box's true visible edge --
+# rather than overshoot into its interior -- is exactly 0.3*72 = 21.6 points.
+PAD_PTS = 0.3 * 72
+
+
 def arrow(p0, p1, color=GRAY, lw=2.4, connectionstyle="arc3,rad=0.0"):
-    # zorder=5 is deliberately ABOVE the box patches (zorder=3) and their text
-    # (zorder=4): FancyBboxPatch's own pad inflates each box's visible area by
-    # 0.3 data units beyond the nominal (x, y, w, h) rectangle the arrow
-    # endpoints are computed from, so an arrowhead that stops at the nominal
-    # box edge is actually drawn partway UNDER the box's true rendered face --
-    # invisible if the arrow is behind the box. Drawing arrows on top fixes
-    # this regardless of the exact endpoint/pad arithmetic.
     a = FancyArrowPatch(p0, p1, arrowstyle="-|>", mutation_scale=22,
                          linewidth=lw, color=color, zorder=5,
-                         connectionstyle=connectionstyle, shrinkA=8, shrinkB=8)
+                         connectionstyle=connectionstyle,
+                         shrinkA=PAD_PTS + 2, shrinkB=PAD_PTS + 2)
     ax.add_patch(a)
 
 
