@@ -2,7 +2,7 @@
 Hyperparameter sensitivity sweep: for RandomForest and GradientBoosting (the
 two tree-ensemble families that performed reasonably across gases), sweep a
 small, defensible grid and check how much external-holdout R2 actually moves
--- replicating paper 23's own finding that model-FAMILY choice matters far
+-- consistent with a general materials-informatics finding that model-FAMILY choice matters far
 more than hyperparameter tuning within a family, for two representative
 gases (CO2, the cleanest generalization-gap result, and N2).
 """

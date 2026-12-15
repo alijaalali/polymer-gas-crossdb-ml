@@ -102,7 +102,7 @@ def temporal_holdout(X, y, years, cutoff):
 def family_holdout(X, y, pim_mask, model_name):
     builder = MODELS[model_name]
     results = {}
-    # Direction 1: train non-PIM, test PIM (matches the paper's own
+    # Direction 1: train non-PIM, test PIM (matches this study's primary
     # structural-novelty framing -- this is the primary, trustworthy direction)
     m1 = _single_threaded(builder())
     m1.fit(X[~pim_mask], y[~pim_mask])

@@ -106,7 +106,7 @@ def fig_parity():
     not optimistic in-sample) overlaid with the real external holdout, one
     panel per gas -- same visualization style as Salehi/Rahmani/Atashrouz,
     Int. J. Hydrogen Energy 48, 33260 (2023) Fig. 7/8, adapted to this
-    paper's own CV-based validation design instead of a single random split."""
+    study's own CV-based validation design instead of a single random split."""
     parity = json.load(open('data/parity_data.json'))
     fig, axes = plt.subplots(3, 2, figsize=(11, 16))
     for ax, gas in zip(axes.flat, GASES):
@@ -254,16 +254,16 @@ def fig_relative_deviation():
     one panel per gas -- adapted from the same diagnostic idea as Salehi/
     Rahmani/Atashrouz 2025 Fig. 9 (deviation vs. magnitude), but plotted as
     the SIGNED LOG10 RESIDUAL rather than a back-transformed linear-scale
-    percentage: these targets span many orders of magnitude (unlike
+    percentage: this study's targets span many orders of magnitude (unlike
     the reference paper's bounded 0-10 wt% hydrogen storage), so a percentage
     deviation blows up without bound for the large, expected log-scale
-    misses that matter most here -- an earlier version of this
+    misses this study's whole analysis is about -- an earlier version of this
     figure clipped that percentage to +/-100%, which hid the true error size
     behind an artificial wall of points pinned at the clip boundary and was
-    discarded as misleading. A signed log10 residual is already a
-    native, bounded, physically meaningful error unit (1.0 = a 10x miss),
-    and this view sharpens, continuously rather than via decile bins, the
-    existing finding that the low-permeability regime is the
+    discarded as misleading. A signed log10 residual is already this study's
+    own native, bounded, physically meaningful error unit (1.0 = a 10x miss),
+    and this view sharpens, continuously rather than via decile bins, this
+    study's own existing finding that the low-permeability regime is the
     worst-predicted for almost every gas."""
     parity = json.load(open('data/parity_data.json'))
     fig, axes = plt.subplots(3, 2, figsize=(11, 16))

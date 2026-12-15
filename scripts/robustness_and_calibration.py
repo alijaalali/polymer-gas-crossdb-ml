@@ -3,7 +3,7 @@ Two analysis-suite items that share infrastructure, run together:
 
 1. Robustness/adversarial stress-testing: inject synthetic Gaussian label noise
    into the training targets, calibrated to realistic measurement uncertainty
-   (same design as paper 28's synthetic-noise-vs-real-shift comparison), and
+   (a synthetic-noise-vs-real-shift comparison design), and
    check how much that degrades external-holdout performance relative to the
    REAL cross-database shift already measured -- if synthetic noise degrades
    performance far less than the real shift does, that rules out "it's just
@@ -12,7 +12,7 @@ Two analysis-suite items that share infrastructure, run together:
 2. Calibration curves: for the one native-uncertainty model (GaussianProcess)
    and a bootstrap-ensemble uncertainty estimate (RandomForest's per-tree
    spread), check predicted-vs-empirical coverage on the external holdout --
-   the paper's own single most important UQ result, since generalization
+   this study's own single most important UQ result, since generalization
    failure of this kind often comes with miscalibrated (overconfident)
    uncertainty too.
 """
