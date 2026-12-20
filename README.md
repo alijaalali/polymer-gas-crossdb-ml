@@ -55,6 +55,10 @@ Run in roughly this order (each script reads from and writes to `data/`):
    holdout, all six gases.
 8. `shap_interaction_heatmap.py` -- pairwise SHAP interaction-value
    heatmap, top-10 features, CO2, gradient-boosting model.
+9. `multitask_bar_chart.py` -- single-task vs. multi-task MLP external-
+   holdout R2 bar chart, complete-case subset, all six gases.
+10. `full_benchmark_heatmap.py` -- external-holdout R2 heatmap, all 18
+    model families x all 6 gases.
 
 ## Software
 
