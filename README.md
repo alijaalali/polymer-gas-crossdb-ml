@@ -50,6 +50,11 @@ Run in roughly this order (each script reads from and writes to `data/`):
 6. `make_figures.py`, `make_new_si_figures.py`, `make_schematic.py`,
    `make_shap_figure_wide.py`, `make_si_holdout_table.py` -- figure and
    table generation from the results produced above.
+7. `cumulative_error_plot.py` -- empirical cumulative distribution of
+   absolute error, gradient-boosting model, in-distribution vs. external
+   holdout, all six gases.
+8. `shap_interaction_heatmap.py` -- pairwise SHAP interaction-value
+   heatmap, top-10 features, CO2, gradient-boosting model.
 
 ## Software
 
