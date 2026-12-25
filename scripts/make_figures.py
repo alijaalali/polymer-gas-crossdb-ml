@@ -141,38 +141,30 @@ def fig_williams():
     worst-predicted chemistries (Troger's-base, CANAL ladders) are also
     geometrically outside the training domain by this independent metric.
 
-    Standardized residuals are recomputed here (not read from the stored
-    test_std_resid field) with a floored denominator: the classical formula
-    R_i = e_i / sqrt(MSE*(1-h_i)) assumes h_i<1, which is guaranteed for
-    TRAINING points (trace(H)=p is an identity of the projection matrix) but
-    NOT for held-out points projected into the same space -- several holdout
-    points here have h>1 (itself a real, meaningful signal: a structure
-    whose leverage exceeds what any training point could have at all, i.e.
-    genuinely far outside the training domain), and dividing by sqrt(1-h)
-    near or past h=1 blew up to residuals in the thousands in an earlier,
-    unusable version of this figure. Flooring (1-h) at 0.01 caps the
-    denominator's shrink to a 10x inflation, which still clearly flags these
-    points as extreme (|R|>>3) without the nonsensical magnitude."""
+    Standardized residuals are now read
+    directly from data/williams_leverage.json's own train_std_resid/
+    test_std_resid fields, computed in scripts/committee_and_diagnostics.py
+    with the statistically correct, formula-matched denominator for each
+    point type -- sqrt(MSE*(1-h_ii)) for TRAINING points (classical internal
+    studentization, valid since h_ii<1 is guaranteed there) and
+    sqrt(MSE*(1+h_ii)) for HOLDOUT points (the correct external
+    prediction-error-variance form, always well-defined, no floor needed).
+    The earlier version of this figure independently recomputed both using
+    the internal (1-h) formula with an arbitrary floor, which is not valid
+    for external points."""
     wl = json.load(open('data/williams_leverage.json'))
-    parity = json.load(open('data/parity_data.json'))
     fig, axes = plt.subplots(3, 2, figsize=(11, 16))
     for ax, gas in zip(axes.flat, GASES):
         if gas not in wl:
             ax.axis('off')
             continue
         d = wl[gas]
-        p = parity[gas]
         h_star = d['h_star']
-        mse = d['mse_train_residuals']
-
-        def std_resid(residual, h):
-            denom = np.sqrt(mse * np.clip(1 - np.asarray(h), 0.01, None))
-            return np.asarray(residual) / denom
 
         train_h = np.array(d['train_hat'])
         test_h = np.array(d['test_hat'])
-        train_R = std_resid(p['train_residual_cv'], train_h)
-        test_R = std_resid(p['test_residual'], test_h)
+        train_R = np.array(d['train_std_resid'])
+        test_R = np.array(d['test_std_resid'])
 
         pct_outside = float(np.mean(test_h > h_star) * 100)
         pct_outlier = float(np.mean(np.abs(test_R) > 3) * 100)
@@ -185,7 +177,7 @@ def fig_williams():
         ax.set_title(f'{GASLABEL[gas]}: {pct_outside:.0f}% holdout outside domain, '
                      f'{pct_outlier:.0f}% outlier')
         ax.set_xlabel('Hat value (leverage)')
-        ax.set_ylabel('Standardized residual (denominator floored at 0.01)')
+        ax.set_ylabel('Standardized residual (internal 1-h for train, external 1+h for holdout)')
         ax.legend(fontsize=8)
     plt.tight_layout()
     plt.savefig('figures/williams_plot.png', dpi=200)

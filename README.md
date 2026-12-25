@@ -59,6 +59,16 @@ Run in roughly this order (each script reads from and writes to `data/`):
    holdout R2 bar chart, complete-case subset, all six gases.
 10. `full_benchmark_heatmap.py` -- external-holdout R2 heatmap, all 18
     model families x all 6 gases.
+11. `sensitivity_novel_only.py` -- reruns the main benchmark restricted to
+    holdout entries with no training-structure overlap at all, as a
+    sensitivity check against the main benchmark's broader inclusion rule.
+12. `training_data_cleaning_withinfold.py` -- redoes the training-data
+    leverage/influence cleaning comparison with outlier flagging performed
+    strictly inside each cross-validation fold's own training portion,
+    to check whether the naive (global-flagging) comparison is optimistic.
+13. `subgroup_by_polymer_type.py` -- re-evaluates each gas's best model
+    separately on neat, blend/copolymer, and crosslinked/modified/
+    carbonized holdout subsets, with no retraining.
 
 ## Software
 

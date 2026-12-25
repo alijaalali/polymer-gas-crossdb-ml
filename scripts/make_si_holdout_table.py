@@ -67,22 +67,35 @@ def parse_condition(cond):
     return temp, notes
 
 
+STATUS_LABEL = {
+    "novel": "Novel",
+    "partial_duplicate": "Partial dup.",
+    "fully_duplicate": "Excluded (dup.)",
+}
+
 gases = ["He", "H2", "O2", "N2", "CO2", "CH4"]
 with open("data/holdout_literature_extracted_with_dupstatus.csv") as f:
     rows = list(csv.DictReader(f))
 
 rows.sort(key=lambda r: (r["Name"], r["Reference"]))
 
+counts = {"novel": 0, "partial_duplicate": 0, "fully_duplicate": 0}
 lines = []
 for r in rows:
     temp, notes = parse_condition(r.get("Condition", ""))
     refnum = DOI_TO_REFNUM[r["Reference"]]
+    status = r.get("DuplicateStatus", "novel")
+    counts[status] = counts.get(status, 0) + 1
     cells = [esc(r["Name"]), r.get("Year", ""), temp, esc(notes)]
     cells += [fmt(r.get(g, "")) for g in gases]
     cells.append(r"\mainref{%d}" % refnum)
+    cells.append(STATUS_LABEL.get(status, status))
     lines.append(" & ".join(cells) + r" \\")
 
 out = "\n".join(lines)
 with open("scripts/_si_holdout_table_rows.tex", "w") as f:
     f.write(out)
 print("wrote", len(lines), "rows to scripts/_si_holdout_table_rows.tex")
+print("status counts:", counts)
+assert counts["novel"] + counts["partial_duplicate"] + counts["fully_duplicate"] == 194
+assert counts["novel"] + counts["partial_duplicate"] == 183, "main benchmark must be 183 rows"

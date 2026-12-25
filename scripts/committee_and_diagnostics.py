@@ -199,13 +199,25 @@ def leverage_williams(gas, D_train, y_train, D_test, residual_train, residual_te
     h_train = hat(T_train)
     h_test = hat(T_test)
 
+    # The classical internal studentized-residual
+    # formula, denominator sqrt(MSE*(1-h_ii)), is only valid for IN-SAMPLE points,
+    # where h_ii is that very point's own contribution to the fit that produced
+    # the residual. An external (holdout) point was never part of the fit, so its
+    # correct prediction-error-variance denominator is sqrt(MSE*(1+h*)) (e.g.
+    # Draper & Smith, Applied Regression Analysis), not 1-h_ii -- the arbitrary
+    # floor the previous version applied when h_ii exceeded 1 was a symptom of
+    # using the wrong formula, not a real edge case requiring special handling.
     mse = float(np.mean(np.asarray(residual_train) ** 2))
-    def std_resid(e, h):
+    def std_resid_internal(e, h):
         denom = np.sqrt(mse * np.clip(1 - h, 1e-8, None))
         return np.asarray(e) / denom
 
-    R_train = std_resid(residual_train, h_train)
-    R_test = std_resid(residual_test, h_test)
+    def std_resid_external(e, h):
+        denom = np.sqrt(mse * (1 + h))
+        return np.asarray(e) / denom
+
+    R_train = std_resid_internal(residual_train, h_train)
+    R_test = std_resid_external(residual_test, h_test)
 
     h_star = 3 * (p + 1) / n
 
