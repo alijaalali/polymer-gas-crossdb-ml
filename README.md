@@ -69,6 +69,15 @@ Run in roughly this order (each script reads from and writes to `data/`):
 13. `subgroup_by_polymer_type.py` -- re-evaluates each gas's best model
     separately on neat, blend/copolymer, and crosslinked/modified/
     carbonized holdout subsets, with no retraining.
+14. `validation_redesign.py` -- prospective (Dataset-A-CV-selected) vs.
+    retrospective (holdout-selected) model comparison, polymer-identity
+    and chemical-cluster grouped cross-validation, publication-weighted
+    holdout performance and leave-one-publication-out sensitivity, and a
+    bootstrap resampling external holdout publications rather than
+    training references.
+15. `robeson_selectivity_analysis.py` -- predicted-vs-measured ideal gas
+    selectivity for four gas pairs, using each gas's own best model, with
+    a top-decile screening-hit-rate check.
 
 ## Software
 
