@@ -78,6 +78,16 @@ Run in roughly this order (each script reads from and writes to `data/`):
 15. `robeson_selectivity_analysis.py` -- predicted-vs-measured ideal gas
     selectivity for four gas pairs, using each gas's own best model, with
     a top-decile screening-hit-rate check.
+16. `polyverse_second_holdout.py` -- evaluates each gas's already-identified
+    best model on a second, independent external permeability dataset,
+    screened for structural overlap against this project's own training
+    and holdout data. The third-party data file itself
+    (`master_transport_2025_08_13.csv`) is not included in this repository
+    and must be downloaded separately from its own source,
+    `github.com/Ramprasad-Group/polyVERSE`
+    (`Other/Gas_permeability_solubility_diffusivity/`), under that
+    repository's own license, and placed at
+    `data/polyverse_master_transport.csv` before running this script.
 
 ## Software
 
