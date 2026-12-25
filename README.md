@@ -88,6 +88,11 @@ Run in roughly this order (each script reads from and writes to `data/`):
     (`Other/Gas_permeability_solubility_diffusivity/`), under that
     repository's own license, and placed at
     `data/polyverse_master_transport.csv` before running this script.
+17. `diffusivity_solubility_analysis.py` -- correlates computed TPSA against
+    real experimental diffusivity and solubility data (same third-party
+    source and placement as item 16) to test which physical term of the
+    solution-diffusion relationship drives TPSA's feature-attribution
+    dominance for whole-molecule permeability.
 
 ## Software
 
