@@ -93,6 +93,10 @@ Run in roughly this order (each script reads from and writes to `data/`):
     source and placement as item 16) to test which physical term of the
     solution-diffusion relationship drives TPSA's feature-attribution
     dominance for whole-molecule permeability.
+18. `graph_embedding_baseline.py` -- a nineteenth model family, a
+    message-passing graph neural network in plain PyTorch operating
+    directly on repeat-unit atomic connectivity, trained and evaluated
+    under the same protocol as the eighteen base models.
 
 ## Software
 
