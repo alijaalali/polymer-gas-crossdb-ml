@@ -74,3 +74,7 @@ Run in roughly this order (each script reads from and writes to `data/`):
 
 Python 3.10; RDKit; scikit-learn; XGBoost; LightGBM; CatBoost; SHAP;
 UMAP-learn; matplotlib; pandas; numpy. No commercial software was used.
+Exact pinned package versions used to run this release's own scripts are
+in `requirements.txt` (`pip install -r requirements.txt`). All scripts use
+fixed random seeds (`random_state=0` throughout), so results are exactly
+reproducible given the same pinned environment.
