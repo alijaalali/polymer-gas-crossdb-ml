@@ -141,7 +141,7 @@ def fig_williams():
     worst-predicted chemistries (Troger's-base, CANAL ladders) are also
     geometrically outside the training domain by this independent metric.
 
-    Standardized residuals are now read
+    V1-round fix (Major Comment 12): standardized residuals are now read
     directly from data/williams_leverage.json's own train_std_resid/
     test_std_resid fields, computed in scripts/committee_and_diagnostics.py
     with the statistically correct, formula-matched denominator for each

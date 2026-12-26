@@ -26,7 +26,7 @@ RDLogger.DisableLog('rdApp.*')
 
 BEST_MODEL_PER_GAS = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 
 

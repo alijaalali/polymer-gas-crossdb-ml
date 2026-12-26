@@ -42,7 +42,7 @@ from benchmark_models import MODELS, GASES, metrics, load_fing
 
 BEST_MODEL_PER_GAS = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 N_COMMITTEE = 5
 PCA_COMPONENTS = 20
@@ -199,12 +199,12 @@ def leverage_williams(gas, D_train, y_train, D_test, residual_train, residual_te
     h_train = hat(T_train)
     h_test = hat(T_test)
 
-    # The classical internal studentized-residual
+    # V1-round fix (Major Comment 12): the classical internal studentized-residual
     # formula, denominator sqrt(MSE*(1-h_ii)), is only valid for IN-SAMPLE points,
     # where h_ii is that very point's own contribution to the fit that produced
     # the residual. An external (holdout) point was never part of the fit, so its
     # correct prediction-error-variance denominator is sqrt(MSE*(1+h*)) (e.g.
-    # Draper & Smith, Applied Regression Analysis), not 1-h_ii -- the arbitrary
+    # Draper & Smith; the reviewer's own derivation), not 1-h_ii -- the arbitrary
     # floor the previous version applied when h_ii exceeded 1 was a symptom of
     # using the wrong formula, not a real edge case requiring special handling.
     mse = float(np.mean(np.asarray(residual_train) ** 2))

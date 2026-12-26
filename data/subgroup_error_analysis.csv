@@ -397,180 +397,180 @@ O2,Ridge,PIM-t-BOC,PIM/ladder (dioxin-dicyanobenzene),novel,1.2787536009528289,1
 O2,Ridge,LDPE,Commercial/commodity (incl. PBI-derived),novel,0.2671717284030138,0.30258046084400414,0.035408732440990354,0.035408732440990354,low
 O2,Ridge,UHMWPE,Commercial/commodity (incl. PBI-derived),novel,-0.012333735073725434,0.30258046084400414,0.31491419591772957,0.31491419591772957,low
 O2,Ridge,HDPE,Commercial/commodity (incl. PBI-derived),novel,-0.21467016498923297,0.30258046084400414,0.5172506258332371,0.5172506258332371,low
-N2,GradientBoosting,PIM-2 (freshly methanol-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.6627578316815743,2.534031217957719,-0.1287266137238552,0.1287266137238552,mid
-N2,GradientBoosting,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.130333768495006,2.534031217957719,0.403697449462713,0.403697449462713,mid
-N2,GradientBoosting,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.250420002308894,2.534031217957719,0.2836112156488251,0.2836112156488251,mid
-N2,GradientBoosting,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.428134794028789,2.534031217957719,0.10589642392893017,0.10589642392893017,mid
-N2,GradientBoosting,P-Ph (DBF-based polyimide),Other/one-off,novel,1.0492180226701815,0.5739845916943472,-0.47523343097583426,0.47523343097583426,mid
-N2,GradientBoosting,P-BrPh (DBF-based polyimide),Other/one-off,novel,1.041392685158225,0.5739845916943472,-0.4674080934638777,0.4674080934638777,mid
-N2,GradientBoosting,P-BrPh (DBF-based polyimide),Other/one-off,novel,1.0334237554869496,0.5739845916943472,-0.4594391637926024,0.4594391637926024,mid
-N2,GradientBoosting,P-BrPh (DBF-based polyimide),Other/one-off,novel,0.9684829485539351,0.5739845916943472,-0.3944983568595879,0.3944983568595879,mid
-N2,GradientBoosting,P-FPh (DBF-based polyimide),Other/one-off,novel,1.1430148002540952,0.5739845916943472,-0.569030208559748,0.569030208559748,mid
-N2,GradientBoosting,P-FPh (DBF-based polyimide),Other/one-off,novel,1.100370545117563,0.5739845916943472,-0.5263859534232157,0.5263859534232157,mid
-N2,GradientBoosting,P-FPh (DBF-based polyimide),Other/one-off,novel,1.0569048513364727,0.5739845916943472,-0.4829202596421255,0.4829202596421255,mid
-N2,GradientBoosting,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.0863598306747482,0.6449945805537288,-0.44136525012101935,0.44136525012101935,mid
-N2,GradientBoosting,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.0718820073061255,0.6449945805537288,-0.42688742675239666,0.42688742675239666,mid
-N2,GradientBoosting,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.041392685158225,0.6449945805537288,-0.3963981046044961,0.3963981046044961,mid
-N2,GradientBoosting,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.4668676203541096,0.5739845916943472,-0.8928830286597623,0.8928830286597623,mid
-N2,GradientBoosting,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.3031960574204888,0.5739845916943472,-0.7292114657261416,0.7292114657261416,mid
-N2,GradientBoosting,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.2600713879850747,0.5739845916943472,-0.6860867962907274,0.6860867962907274,mid
-N2,GradientBoosting,AO-PIM-1,PIM/ladder (dioxin-dicyanobenzene),novel,1.7403626894942439,2.534031217957719,0.7936685284634752,0.7936685284634752,mid
-N2,GradientBoosting,PIM-BM-70%,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.60959440922522,2.447339967294624,-0.16225444193059602,0.16225444193059602,mid
-N2,GradientBoosting,Troger's base (TB),Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.7993405494535817,1.0880786688062904,0.28873811935270877,0.28873811935270877,mid
-N2,GradientBoosting,PIM-BM/TB = 10:1,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.3541084391474008,2.447339967294624,0.09323152814722313,0.09323152814722313,mid
-N2,GradientBoosting,PIM-BM/TB = 10:3,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.320146286111054,2.447339967294624,0.1271936811835701,0.1271936811835701,mid
-N2,GradientBoosting,PIM-BM/TB = 10:5,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1522883443830563,2.447339967294624,0.2950516229115676,0.2950516229115676,mid
-N2,GradientBoosting,PIM-BM/TB = 10:7,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1172712956557644,2.447339967294624,0.33006867163885945,0.33006867163885945,mid
-N2,GradientBoosting,PIM-BM/TB = 1:1,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.041392685158225,0.9753175022300479,-1.0660751829281772,1.0660751829281772,mid
-N2,GradientBoosting,PIM-BM-70%-250C-10h,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,1.7075701760979363,2.447339967294624,0.7397697911966876,0.7397697911966876,mid
-N2,GradientBoosting,PIM-BM-70%-300C-5h,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,1.7242758696007892,2.447339967294624,0.7230640976938347,0.7230640976938347,mid
-N2,GradientBoosting,Troger's base-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.3010299956639812,1.0880786688062904,0.7870486731423092,0.7870486731423092,mid
-N2,GradientBoosting,Troger's base-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.5440680443502757,1.0880786688062904,0.5440106244560148,0.5440106244560148,mid
-N2,GradientBoosting,PIM-1/TB,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,2.255272505103306,1.1988888173214283,-1.0563836877818777,1.0563836877818777,mid
-N2,GradientBoosting,PIM-1/TB-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,1.9590413923210936,1.1988888173214283,-0.7601525749996654,0.7601525749996654,mid
-N2,GradientBoosting,PIM-1/TB-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,1.8512583487190752,1.1988888173214283,-0.652369531397647,0.652369531397647,mid
-N2,GradientBoosting,XPIM-BM/TB-80C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6434526764861874,0.9753175022300479,-0.6681351742561396,0.6681351742561396,mid
-N2,GradientBoosting,XPIM-BM/TB-120C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.5185139398778875,0.9753175022300479,-0.5431964376478396,0.5431964376478396,mid
-N2,GradientBoosting,XPIM-BM/TB-200C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.255272505103306,0.9753175022300479,-0.27995500287325814,0.27995500287325814,mid
-N2,GradientBoosting,XPIM-BM/TB-250C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.3979400086720377,0.9753175022300479,-0.42262250644198984,0.42262250644198984,mid
-N2,GradientBoosting,XPIM-BM/TB-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9542425094393249,0.9753175022300479,0.021074992790723,0.021074992790723,mid
-N2,GradientBoosting,XPIM-BM/TB-250C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.6434526764861874,0.9753175022300479,0.33186482574386045,0.33186482574386045,mid
-N2,GradientBoosting,XPIM-BM/TB-250C-40h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9822712330395684,0.9753175022300479,-0.006953730809520553,0.006953730809520553,mid
-N2,GradientBoosting,XPIM-BM/TB-300C-2h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9731278535996987,0.9753175022300479,0.0021896486303492058,0.0021896486303492058,mid
-N2,GradientBoosting,XPIM-BM/TB-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.20411998265592482,0.9753175022300479,0.7711975195741231,0.7711975195741231,low
-N2,GradientBoosting,XPIM-BM/TB-300C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.1958996524092338,0.9753175022300479,-0.22058215017918592,0.22058215017918592,mid
-N2,GradientBoosting,PIM-BM-70%-0ppmO2atmosphere,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.041392685158225,2.447339967294624,0.40594728213639897,0.40594728213639897,mid
-N2,GradientBoosting,PIM-BM-70%-airatmosphere,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,0.3010299956639812,2.447339967294624,2.1463099716306426,2.1463099716306426,mid
-N2,GradientBoosting,TB-0ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.6232492903979004,1.0880786688062904,0.46482937840839,0.46482937840839,mid
-N2,GradientBoosting,TB-airatmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.721246399047171,1.0880786688062904,1.8093250678534614,1.8093250678534614,low
-N2,GradientBoosting,PIM-BM/TB-0ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6665179805548809,0.9753175022300479,-0.691200478324833,0.691200478324833,mid
-N2,GradientBoosting,PIM-BM/TB-50ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.575187844927661,0.9753175022300479,-0.5998703426976132,0.5998703426976132,mid
-N2,GradientBoosting,PIM-BM/TB-500ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.0453229787866574,0.9753175022300479,-0.07000547655660949,0.07000547655660949,mid
-N2,GradientBoosting,PIM-BM/TB-airatmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.17392519729917352,0.9753175022300479,1.1492426995292213,1.1492426995292213,low
-N2,GradientBoosting,XPIM-BM/TB(250C-10h)-measuredAt45C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9956351945975499,0.9753175022300479,-0.020317692367502027,0.020317692367502027,mid
-N2,GradientBoosting,XPIM-BM/TB(250C-10h)-measuredAt55C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9684829485539351,0.9753175022300479,0.006834553676112742,0.006834553676112742,mid
-N2,GradientBoosting,XPIM-BM/TB(250C-10h)-measuredAt0C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.5228787452803376,0.9753175022300479,1.4981962475103856,1.4981962475103856,low
-N2,GradientBoosting,XPIM-BM/TB(250C-10h)-measuredAtMinus20C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.8538719643217619,0.9753175022300479,1.8291894665518098,1.8291894665518098,low
-N2,GradientBoosting,PES (Ultrason E),Commercial/commodity (incl. PBI-derived),novel,-1.0969100130080565,-0.8327755964024172,0.2641344166056393,0.2641344166056393,low
-N2,GradientBoosting,PES (Ultrason E),Commercial/commodity (incl. PBI-derived),novel,-1.0457574905606752,-0.8327755964024172,0.21298189415825808,0.21298189415825808,low
-N2,GradientBoosting,PBI (Celazole),Commercial/commodity (incl. PBI-derived),novel,-2.6989700043360187,0.14051223935114393,2.8394822436871627,2.8394822436871627,low
-N2,GradientBoosting,PBI (Celazole),Commercial/commodity (incl. PBI-derived),novel,-2.6989700043360187,0.14051223935114393,2.8394822436871627,2.8394822436871627,low
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.576341350205793,-0.0007368972678671703,-2.57707824747366,2.57707824747366,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.429752280002408,-0.0007368972678671703,-2.430489177270275,2.430489177270275,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.3138672203691533,-0.0007368972678671703,-2.3146041176370202,2.3146041176370202,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1903316981702914,-0.0007368972678671703,-2.1910685954381584,2.1910685954381584,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.9628426812012425,-0.0007368972678671703,-1.9635795784691097,1.9635795784691097,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6532125137753437,-0.0007368972678671703,-1.653949411043211,1.653949411043211,mid
-N2,GradientBoosting,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.287801729930226,-0.0007368972678671703,-1.2885386271980932,1.2885386271980932,mid
-N2,GradientBoosting,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.2528530309798933,1.149045512493644,-1.1038075184862493,1.1038075184862493,mid
-N2,GradientBoosting,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1789769472931693,1.149045512493644,-1.0299314347995252,1.0299314347995252,mid
-N2,GradientBoosting,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.0681858617461617,1.149045512493644,-0.9191403492525176,0.9191403492525176,mid
-N2,GradientBoosting,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.9731278535996986,1.149045512493644,-0.8240823411060545,0.8240823411060545,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,3.0755469613925306,2.569908986102346,-0.5056379752901847,0.5056379752901847,ultra-high
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.717670503002262,2.569908986102346,-0.14776151689991623,0.14776151689991623,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.603144372620182,2.569908986102346,-0.03323538651783631,0.03323538651783631,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.4471580313422194,2.569908986102346,0.12275095476012643,0.12275095476012643,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.290034611362518,2.569908986102346,0.279874374739828,0.279874374739828,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.103803720955957,2.569908986102346,0.46610526514638906,0.46610526514638906,mid
-N2,GradientBoosting,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.0492180226701815,2.569908986102346,0.5206909634321644,0.5206909634321644,mid
-N2,GradientBoosting,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.530199698203082,2.569908986102346,0.03970928789926376,0.03970928789926376,mid
-N2,GradientBoosting,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.3010299956639813,2.569908986102346,0.2688789904383646,0.2688789904383646,mid
-N2,GradientBoosting,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.278753600952829,2.569908986102346,0.291155385149517,0.291155385149517,mid
-N2,GradientBoosting,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.187520720836463,2.569908986102346,0.38238826526588277,0.38238826526588277,mid
-N2,GradientBoosting,PIM-TMN-Trip,Other/one-off,novel,3.5490032620257876,2.7696865364438605,-0.7793167255819271,0.7793167255819271,ultra-high
-N2,GradientBoosting,PIM-TMN-Trip,Other/one-off,novel,3.294466226161593,2.7696865364438605,-0.5247796897177324,0.5247796897177324,ultra-high
-N2,GradientBoosting,PIM-TMN-Trip,Other/one-off,novel,3.167317334748176,2.7696865364438605,-0.39763079830431547,0.39763079830431547,ultra-high
-N2,GradientBoosting,PIM-TMN-Trip,Other/one-off,novel,3.110252917353403,2.7696865364438605,-0.3405663809095425,0.3405663809095425,ultra-high
-N2,GradientBoosting,PIM-TMN-Trip,Other/one-off,novel,3.041392685158225,2.7696865364438605,-0.2717061487143644,0.2717061487143644,ultra-high
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,3.4082399653118496,2.569908986102346,-0.8383309792095037,0.8383309792095037,ultra-high
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,3.326335860928751,2.569908986102346,-0.7564268748264054,0.7564268748264054,ultra-high
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,3.1583624920952498,2.569908986102346,-0.5884535059929039,0.5884535059929039,ultra-high
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,2.9876662649262746,2.569908986102346,-0.41775727882392877,0.41775727882392877,mid
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,2.957607287060095,2.569908986102346,-0.38769830095774926,0.38769830095774926,mid
-N2,GradientBoosting,PIM-HMI-Trip,Other/one-off,novel,2.905256048748451,2.569908986102346,-0.33534706264610525,0.33534706264610525,mid
-N2,GradientBoosting,PIM-TFM-BTrip,Other/one-off,novel,3.2624510897304293,2.4537731374884078,-0.8086779522420215,0.8086779522420215,ultra-high
-N2,GradientBoosting,PIM-TFM-BTrip,Other/one-off,novel,3.037426497940624,2.4537731374884078,-0.583653360452216,0.583653360452216,ultra-high
-N2,GradientBoosting,PIM-TFM-BTrip,Other/one-off,novel,2.942008053022313,2.4537731374884078,-0.4882349155339054,0.4882349155339054,mid
-N2,GradientBoosting,PIM-TFM-BTrip,Other/one-off,novel,2.8981764834976764,2.4537731374884078,-0.4444033460092687,0.4444033460092687,mid
-N2,GradientBoosting,PIM-TFM-BTrip,Other/one-off,novel,2.858537197569639,2.4537731374884078,-0.4047640600812312,0.4047640600812312,mid
-N2,GradientBoosting,PIM-DTFM-BTrip,Other/one-off,novel,3.4771212547196626,2.4537731374884078,-1.0233481172312549,1.0233481172312549,ultra-high
-N2,GradientBoosting,PIM-DTFM-BTrip,Other/one-off,novel,3.255272505103306,2.4537731374884078,-0.8014993676148983,0.8014993676148983,ultra-high
-N2,GradientBoosting,PIM-DTFM-BTrip,Other/one-off,novel,3.113943352306837,2.4537731374884078,-0.6601702148184292,0.6601702148184292,ultra-high
-N2,GradientBoosting,PIM-DTFM-BTrip,Other/one-off,novel,2.936513742478893,2.4537731374884078,-0.48274060499048543,0.48274060499048543,mid
-N2,GradientBoosting,PIM-DTFM-BTrip,Other/one-off,novel,2.869818207979328,2.4537731374884078,-0.4160450704909202,0.4160450704909202,mid
-N2,GradientBoosting,PIM-DM-BTrip,Other/one-off,novel,3.0086001717619175,2.5359421497946633,-0.47265802196725426,0.47265802196725426,mid
-N2,GradientBoosting,PIM-DM-BTrip,Other/one-off,novel,2.7168377232995247,2.5359421497946633,-0.1808955735048614,0.1808955735048614,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.884795363948981,-0.041136478910777895,-0.9259318428597588,0.9259318428597588,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8825245379548805,-0.041136478910777895,-0.9236610168656584,0.9236610168656584,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8813846567705729,-0.041136478910777895,-0.9225211356813507,0.9225211356813507,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8796692056320535,-0.041136478910777895,-0.9208056845428314,0.9208056845428314,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8779469516291882,-0.041136478910777895,-0.9190834305399661,0.9190834305399661,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8779469516291882,-0.041136478910777895,-0.9190834305399661,0.9190834305399661,mid
-N2,GradientBoosting,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.877371345869774,-0.041136478910777895,-0.9185078247805519,0.9185078247805519,mid
-N2,GradientBoosting,"Troger's base polymer (TB, uncrosslinked)",Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.0214373964670898,1.0880786688062904,0.0666412723392007,0.0666412723392007,mid
-N2,GradientBoosting,TB crosslinked 2.5wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.1044188206475947,1.0880786688062904,-0.016340151841304218,0.016340151841304218,mid
-N2,GradientBoosting,TB crosslinked 5.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.7778616241762419,1.0880786688062904,0.3102170446300485,0.3102170446300485,mid
-N2,GradientBoosting,TB crosslinked 10.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.33162971762993226,1.0880786688062904,0.7564489511763581,0.7564489511763581,mid
-N2,GradientBoosting,TB crosslinked 15.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.25527250510330607,1.0880786688062904,0.8328061637029844,0.8328061637029844,low
-N2,GradientBoosting,TB crosslinked 10.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.490379920003179,1.0880786688062904,0.5976987488031115,0.5976987488031115,mid
-N2,GradientBoosting,CANAL-Me-Me2F,CANAL ladder,novel,2.568201724066995,2.3478892813372845,-0.2203124427297105,0.2203124427297105,mid
-N2,GradientBoosting,CANAL-Me-Me2F,CANAL ladder,novel,1.5563025007672873,2.3478892813372845,0.7915867805699972,0.7915867805699972,mid
-N2,GradientBoosting,CANAL-Me-Me2F,CANAL ladder,novel,1.255272505103306,2.3478892813372845,1.0926167762339785,1.0926167762339785,mid
-N2,GradientBoosting,CANAL-Me-S5F,CANAL ladder,novel,2.342422680822206,2.3806122526227878,0.03818957180058158,0.03818957180058158,mid
-N2,GradientBoosting,CANAL-Me-S5F,CANAL ladder,novel,1.4913616938342726,2.3806122526227878,0.8892505587885151,0.8892505587885151,mid
-N2,GradientBoosting,CANAL-Me-S5F,CANAL ladder,novel,1.1846914308175989,2.3806122526227878,1.1959208218051889,1.1959208218051889,mid
-N2,GradientBoosting,CANAL-Me-S6F,CANAL ladder,novel,2.271841606536499,2.3806122526227878,0.10877064608628872,0.10877064608628872,mid
-N2,GradientBoosting,CANAL-Me-S6F,CANAL ladder,novel,2.3502480183341627,2.3806122526227878,0.030364234288625003,0.030364234288625003,mid
-N2,GradientBoosting,CANAL-Me-S6F,CANAL ladder,novel,1.3384564936046048,2.3806122526227878,1.042155759018183,1.042155759018183,mid
-N2,GradientBoosting,CANAL-Me-DHP,CANAL ladder,novel,2.369215857410143,1.6278076375175592,-0.7414082198925838,0.7414082198925838,mid
-N2,GradientBoosting,CANAL-Me-DHP,CANAL ladder,novel,1.2068258760318498,1.6278076375175592,0.4209817614857094,0.4209817614857094,mid
-N2,GradientBoosting,CANAL-Me-DHP,CANAL ladder,novel,0.414973347970818,1.6278076375175592,1.2128342895467412,1.2128342895467412,mid
-N2,GradientBoosting,PI-Blend-3 (20wt% PIM-6FDA-OH + 80wt% 6FDA-DABA),"Polyimide (6FDA/other, non-PIM)",novel,-0.6777807052660807,0.05769457805819919,0.7354752833242799,0.7354752833242799,low
-N2,GradientBoosting,6FDA-DABA,"Polyimide (6FDA/other, non-PIM)",novel,-0.3726341434072674,0.05769457805819919,0.43032872146546663,0.43032872146546663,low
-N2,GradientBoosting,PIM-6FDA,"Polyimide (6FDA/other, non-PIM)",novel,0.6219029608912305,1.3701534437041334,0.7482504828129029,0.7482504828129029,mid
-N2,GradientBoosting,PI-Blend-1 (80wt% PIM-6FDA-OH + 20wt% 6FDA-DABA),"Polyimide (6FDA/other, non-PIM)",novel,0.5286596452349899,1.2573922771278911,0.7287326318929013,0.7287326318929013,mid
-N2,GradientBoosting,PI-Blend-2,"Polyimide (6FDA/other, non-PIM)",novel,-0.2247537402597636,0.20627586091647757,0.4310296011762412,0.4310296011762412,low
-N2,GradientBoosting,PI-Blend-4,"Polyimide (6FDA/other, non-PIM)",novel,0.4915017662373264,1.3701534437041334,0.878651677466807,0.878651677466807,mid
-N2,GradientBoosting,PI-Blend-5,"Polyimide (6FDA/other, non-PIM)",novel,-0.4596705252091263,0.05769457805819919,0.5173651032673255,0.5173651032673255,low
-N2,GradientBoosting,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0,2.670911282386004,-0.32908871761399583,0.32908871761399583,mid
-N2,GradientBoosting,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.7041505168397992,2.670911282386004,-0.033239234453795063,0.033239234453795063,mid
-N2,GradientBoosting,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6053050461411096,2.670911282386004,0.06560623624489459,0.06560623624489459,mid
-N2,GradientBoosting,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.591064607026499,2.670911282386004,0.07984667535950507,0.07984667535950507,mid
-N2,GradientBoosting,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0718820073061255,2.670911282386004,-0.4009707249201213,0.4009707249201213,ultra-high
-N2,GradientBoosting,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.81424759573192,2.670911282386004,-0.143336313345916,0.143336313345916,mid
-N2,GradientBoosting,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.8055008581584002,2.670911282386004,-0.13458957577239605,0.13458957577239605,mid
-N2,GradientBoosting,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6580113966571126,2.670911282386004,0.012899885728891558,0.012899885728891558,mid
-N2,GradientBoosting,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0827853703164503,1.8149566103436352,-1.267828759972815,1.267828759972815,ultra-high
-N2,GradientBoosting,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.699837725867246,1.8149566103436352,-0.8848811155236107,0.8848811155236107,mid
-N2,GradientBoosting,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.7015679850559273,1.8149566103436352,-0.8866113747122921,0.8866113747122921,mid
-N2,GradientBoosting,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6020599913279625,1.8149566103436352,-0.7871033809843273,0.7871033809843273,mid
-N2,GradientBoosting,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.61066016308988,1.8149566103436352,-0.7957035527462448,0.7957035527462448,mid
-N2,GradientBoosting,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.9175055095525466,2.243875430539767,-0.6736300790127796,0.6736300790127796,mid
-N2,GradientBoosting,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.586587304671755,2.243875430539767,-0.3427118741319881,0.3427118741319881,mid
-N2,GradientBoosting,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.499687082618404,2.243875430539767,-0.2558116520786369,0.2558116520786369,mid
-N2,GradientBoosting,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.3783979009481375,2.243875430539767,-0.1345224704083705,0.1345224704083705,mid
-N2,GradientBoosting,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,2.0253058652647704,1.423768415155334,-0.6015374501094364,0.6015374501094364,mid
-N2,GradientBoosting,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.9242792860618816,1.423768415155334,-0.5005108709065476,0.5005108709065476,mid
-N2,GradientBoosting,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.8573324964312685,1.423768415155334,-0.4335640812759345,0.4335640812759345,mid
-N2,GradientBoosting,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.8864907251724818,1.423768415155334,-0.4627223100171478,0.4627223100171478,mid
-N2,GradientBoosting,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.6232492903979006,1.423768415155334,-0.19948087524256652,0.19948087524256652,mid
-N2,GradientBoosting,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.4329692908744058,0.1400148763304792,-1.2929544145439267,1.2929544145439267,mid
-N2,GradientBoosting,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.3944516808262164,0.1400148763304792,-1.2544368044957372,1.2544368044957372,mid
-N2,GradientBoosting,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.2576785748691846,0.1400148763304792,-1.1176636985387054,1.1176636985387054,mid
-N2,GradientBoosting,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.2405492482825997,0.1400148763304792,-1.1005343719521206,1.1005343719521206,mid
-N2,GradientBoosting,TZPIM-50 (water-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.110589710299249,2.670911282386004,0.5603215720867554,0.5603215720867554,mid
-N2,GradientBoosting,TZPIM-50 (methanol-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.2833012287035497,2.670911282386004,0.3876100536824545,0.3876100536824545,mid
-N2,GradientBoosting,PIM-1-IL1,PIM/ladder (dioxin-dicyanobenzene),novel,1.5563025007672873,2.670911282386004,1.114608781618717,1.114608781618717,mid
-N2,GradientBoosting,PIM-1-IL2,PIM/ladder (dioxin-dicyanobenzene),novel,1.5440680443502757,2.630599119022941,1.0865310746726653,1.0865310746726653,mid
-N2,GradientBoosting,PIM-1-IL3,PIM/ladder (dioxin-dicyanobenzene),novel,1.3617278360175928,2.4070278039315607,1.0452999679139678,1.0452999679139678,mid
-N2,GradientBoosting,PIM-SBI-Trip,PIM/ladder (dioxin-dicyanobenzene),novel,3.364550995353972,2.4473739246474664,-0.9171770707065057,0.9171770707065057,ultra-high
-N2,GradientBoosting,PIM-SBI-Trip,PIM/ladder (dioxin-dicyanobenzene),novel,2.673020907128896,2.4473739246474664,-0.22564698248142978,0.22564698248142978,mid
-N2,GradientBoosting,PIM-1/SBI-Trip copolymer,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.1132746924643504,2.3732890384263636,-0.7399856540379868,0.7399856540379868,ultra-high
-N2,GradientBoosting,PIM-1/SBI-Trip copolymer,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.5289167002776547,2.3732890384263636,-0.15562766185129107,0.15562766185129107,mid
-N2,GradientBoosting,PIM-t-BOC,PIM/ladder (dioxin-dicyanobenzene),novel,0.5563025007672873,0.7384961077904949,0.18219360702320764,0.18219360702320764,mid
-N2,GradientBoosting,LDPE,Commercial/commodity (incl. PBI-derived),novel,-0.19111413264018787,0.3479411272871925,0.5390552599273803,0.5390552599273803,low
-N2,GradientBoosting,UHMWPE,Commercial/commodity (incl. PBI-derived),novel,-0.3595185630295782,0.3479411272871925,0.7074596903167707,0.7074596903167707,low
-N2,GradientBoosting,HDPE,Commercial/commodity (incl. PBI-derived),novel,-0.6161846340195687,0.3479411272871925,0.9641257613067612,0.9641257613067612,low
+N2,MLP,PIM-2 (freshly methanol-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.6627578316815743,2.4033261171850464,-0.2594317144965279,0.2594317144965279,mid
+N2,MLP,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.130333768495006,2.4033261171850464,0.2729923486900403,0.2729923486900403,mid
+N2,MLP,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.250420002308894,2.4033261171850464,0.15290611487615235,0.15290611487615235,mid
+N2,MLP,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,2.428134794028789,2.4033261171850464,-0.02480867684374255,0.02480867684374255,mid
+N2,MLP,P-Ph (DBF-based polyimide),Other/one-off,novel,1.0492180226701815,0.36033535046037174,-0.6888826722098098,0.6888826722098098,mid
+N2,MLP,P-BrPh (DBF-based polyimide),Other/one-off,novel,1.041392685158225,0.2189244135342057,-0.8224682716240193,0.8224682716240193,mid
+N2,MLP,P-BrPh (DBF-based polyimide),Other/one-off,novel,1.0334237554869496,0.2189244135342057,-0.814499341952744,0.814499341952744,mid
+N2,MLP,P-BrPh (DBF-based polyimide),Other/one-off,novel,0.9684829485539351,0.2189244135342057,-0.7495585350197295,0.7495585350197295,mid
+N2,MLP,P-FPh (DBF-based polyimide),Other/one-off,novel,1.1430148002540952,0.5260280605563536,-0.6169867396977415,0.6169867396977415,mid
+N2,MLP,P-FPh (DBF-based polyimide),Other/one-off,novel,1.100370545117563,0.5260280605563536,-0.5743424845612093,0.5743424845612093,mid
+N2,MLP,P-FPh (DBF-based polyimide),Other/one-off,novel,1.0569048513364727,0.5260280605563536,-0.5308767907801191,0.5308767907801191,mid
+N2,MLP,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.0863598306747482,0.462966198467932,-0.6233936322068161,0.6233936322068161,mid
+N2,MLP,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.0718820073061255,0.462966198467932,-0.6089158088381934,0.6089158088381934,mid
+N2,MLP,P-CF3Ph (DBF-based polyimide),Other/one-off,novel,1.041392685158225,0.462966198467932,-0.5784264866902928,0.5784264866902928,mid
+N2,MLP,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.4668676203541096,0.3401492223063486,-1.1267183980477609,1.1267183980477609,mid
+N2,MLP,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.3031960574204888,0.3401492223063486,-0.9630468351141402,0.9630468351141402,mid
+N2,MLP,P-5FPh (DBF-based polyimide),Other/one-off,novel,1.2600713879850747,0.3401492223063486,-0.9199221656787261,0.9199221656787261,mid
+N2,MLP,AO-PIM-1,PIM/ladder (dioxin-dicyanobenzene),novel,1.7403626894942439,2.390118586248918,0.6497558967546742,0.6497558967546742,mid
+N2,MLP,PIM-BM-70%,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.60959440922522,2.438376652342747,-0.1712177568824731,0.1712177568824731,mid
+N2,MLP,Troger's base (TB),Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.7993405494535817,1.2482872630510709,0.44894671359748917,0.44894671359748917,mid
+N2,MLP,PIM-BM/TB = 10:1,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.3541084391474008,2.227502097103903,-0.12660634204349774,0.12660634204349774,mid
+N2,MLP,PIM-BM/TB = 10:3,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.320146286111054,2.020287177755741,-0.2998591083553128,0.2998591083553128,mid
+N2,MLP,PIM-BM/TB = 10:5,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1522883443830563,1.8792373652643954,-0.27305097911866083,0.27305097911866083,mid
+N2,MLP,PIM-BM/TB = 10:7,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1172712956557644,1.7885446595440007,-0.3287266361117638,0.3287266361117638,mid
+N2,MLP,PIM-BM/TB = 1:1,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.041392685158225,1.7057821036717769,-0.33561058148644807,0.33561058148644807,mid
+N2,MLP,PIM-BM-70%-250C-10h,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,1.7075701760979363,2.438376652342747,0.7308064762448105,0.7308064762448105,mid
+N2,MLP,PIM-BM-70%-300C-5h,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,1.7242758696007892,2.438376652342747,0.7141007827419577,0.7141007827419577,mid
+N2,MLP,Troger's base-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.3010299956639812,1.2482872630510709,0.9472572673870896,0.9472572673870896,mid
+N2,MLP,Troger's base-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.5440680443502757,1.2482872630510709,0.7042192187007952,0.7042192187007952,mid
+N2,MLP,PIM-1/TB,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,2.255272505103306,1.8514445819832457,-0.40382792312006033,0.40382792312006033,mid
+N2,MLP,PIM-1/TB-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,1.9590413923210936,1.8514445819832457,-0.10759681033784796,0.10759681033784796,mid
+N2,MLP,PIM-1/TB-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),partial_duplicate,1.8512583487190752,1.8514445819832457,0.0001862332641704434,0.0001862332641704434,mid
+N2,MLP,XPIM-BM/TB-80C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6434526764861874,1.7057821036717769,0.062329427185589426,0.062329427185589426,mid
+N2,MLP,XPIM-BM/TB-120C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.5185139398778875,1.7057821036717769,0.18726816379388933,0.18726816379388933,mid
+N2,MLP,XPIM-BM/TB-200C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.255272505103306,1.7057821036717769,0.45050959856847084,0.45050959856847084,mid
+N2,MLP,XPIM-BM/TB-250C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.3979400086720377,1.7057821036717769,0.30784209499973914,0.30784209499973914,mid
+N2,MLP,XPIM-BM/TB-250C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9542425094393249,1.7057821036717769,0.751539594232452,0.751539594232452,mid
+N2,MLP,XPIM-BM/TB-250C-20h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.6434526764861874,1.7057821036717769,1.0623294271855894,1.0623294271855894,mid
+N2,MLP,XPIM-BM/TB-250C-40h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9822712330395684,1.7057821036717769,0.7235108706322084,0.7235108706322084,mid
+N2,MLP,XPIM-BM/TB-300C-2h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9731278535996987,1.7057821036717769,0.7326542500720782,0.7326542500720782,mid
+N2,MLP,XPIM-BM/TB-300C-5h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.20411998265592482,1.7057821036717769,1.501662121015852,1.501662121015852,low
+N2,MLP,XPIM-BM/TB-300C-10h,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.1958996524092338,1.7057821036717769,0.5098824512625431,0.5098824512625431,mid
+N2,MLP,PIM-BM-70%-0ppmO2atmosphere,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.041392685158225,2.438376652342747,0.3969839671845219,0.3969839671845219,mid
+N2,MLP,PIM-BM-70%-airatmosphere,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,0.3010299956639812,2.438376652342747,2.1373466566787656,2.1373466566787656,mid
+N2,MLP,TB-0ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.6232492903979004,1.2482872630510709,0.6250379726531704,0.6250379726531704,mid
+N2,MLP,TB-airatmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.721246399047171,1.2482872630510709,1.9695336620982418,1.9695336620982418,low
+N2,MLP,PIM-BM/TB-0ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6665179805548809,1.7057821036717769,0.03926412311689598,0.03926412311689598,mid
+N2,MLP,PIM-BM/TB-50ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.575187844927661,1.7057821036717769,0.1305942587441158,0.1305942587441158,mid
+N2,MLP,PIM-BM/TB-500ppmO2atmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.0453229787866574,1.7057821036717769,0.6604591248851195,0.6604591248851195,mid
+N2,MLP,PIM-BM/TB-airatmosphere,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.17392519729917352,1.7057821036717769,1.8797073009709504,1.8797073009709504,low
+N2,MLP,XPIM-BM/TB(250C-10h)-measuredAt45C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9956351945975499,1.7057821036717769,0.710146909074227,0.710146909074227,mid
+N2,MLP,XPIM-BM/TB(250C-10h)-measuredAt55C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.9684829485539351,1.7057821036717769,0.7372991551178417,0.7372991551178417,mid
+N2,MLP,XPIM-BM/TB(250C-10h)-measuredAt0C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.5228787452803376,1.7057821036717769,2.2286608489521145,2.2286608489521145,low
+N2,MLP,XPIM-BM/TB(250C-10h)-measuredAtMinus20C,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,-0.8538719643217619,1.7057821036717769,2.559654067993539,2.559654067993539,low
+N2,MLP,PES (Ultrason E),Commercial/commodity (incl. PBI-derived),novel,-1.0969100130080565,-0.567840687354016,0.5290693256540404,0.5290693256540404,low
+N2,MLP,PES (Ultrason E),Commercial/commodity (incl. PBI-derived),novel,-1.0457574905606752,-0.567840687354016,0.4779168032066592,0.4779168032066592,low
+N2,MLP,PBI (Celazole),Commercial/commodity (incl. PBI-derived),novel,-2.6989700043360187,0.06473416035190388,2.7637041646879226,2.7637041646879226,low
+N2,MLP,PBI (Celazole),Commercial/commodity (incl. PBI-derived),novel,-2.6989700043360187,0.06473416035190388,2.7637041646879226,2.7637041646879226,low
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.576341350205793,0.4196063024044686,-2.1567350478013245,2.1567350478013245,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.429752280002408,0.4196063024044686,-2.0101459775979396,2.0101459775979396,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.3138672203691533,0.4196063024044686,-1.8942609179646848,1.8942609179646848,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1903316981702914,0.4196063024044686,-1.7707253957658229,1.7707253957658229,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.9628426812012425,0.4196063024044686,-1.5432363787967738,1.5432363787967738,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.6532125137753437,0.4196063024044686,-1.233606211370875,1.233606211370875,mid
+N2,MLP,TTA-75,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.287801729930226,0.4196063024044686,-0.8681954275257574,0.8681954275257574,mid
+N2,MLP,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.2528530309798933,1.4050247301671144,-0.8478283008127789,0.8478283008127789,mid
+N2,MLP,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.1789769472931693,1.4050247301671144,-0.7739522171260549,0.7739522171260549,mid
+N2,MLP,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,2.0681858617461617,1.4050247301671144,-0.6631611315790473,0.6631611315790473,mid
+N2,MLP,TTA-0,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.9731278535996986,1.4050247301671144,-0.5681031234325842,0.5681031234325842,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,3.0755469613925306,2.6362350323196106,-0.43931192907291994,0.43931192907291994,ultra-high
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.717670503002262,2.6362350323196106,-0.08143547068265145,0.08143547068265145,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.603144372620182,2.6362350323196106,0.03309065969942848,0.03309065969942848,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.4471580313422194,2.6362350323196106,0.18907700097739122,0.18907700097739122,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.290034611362518,2.6362350323196106,0.3462004209570928,0.3462004209570928,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.103803720955957,2.6362350323196106,0.5324313113636538,0.5324313113636538,mid
+N2,MLP,PIM-BTrip (160um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.0492180226701815,2.6362350323196106,0.5870170096494292,0.5870170096494292,mid
+N2,MLP,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.530199698203082,2.6362350323196106,0.10603533411652855,0.10603533411652855,mid
+N2,MLP,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.3010299956639813,2.6362350323196106,0.3352050366556294,0.3352050366556294,mid
+N2,MLP,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.278753600952829,2.6362350323196106,0.3574814313667818,0.3574814313667818,mid
+N2,MLP,PIM-BTrip (64um film),PIM/ladder (dioxin-dicyanobenzene),novel,2.187520720836463,2.6362350323196106,0.44871431148314755,0.44871431148314755,mid
+N2,MLP,PIM-TMN-Trip,Other/one-off,novel,3.5490032620257876,3.084178565119056,-0.46482469690673156,0.46482469690673156,ultra-high
+N2,MLP,PIM-TMN-Trip,Other/one-off,novel,3.294466226161593,3.084178565119056,-0.21028766104253682,0.21028766104253682,ultra-high
+N2,MLP,PIM-TMN-Trip,Other/one-off,novel,3.167317334748176,3.084178565119056,-0.08313876962911992,0.08313876962911992,ultra-high
+N2,MLP,PIM-TMN-Trip,Other/one-off,novel,3.110252917353403,3.084178565119056,-0.026074352234346954,0.026074352234346954,ultra-high
+N2,MLP,PIM-TMN-Trip,Other/one-off,novel,3.041392685158225,3.084178565119056,0.042785879960831164,0.042785879960831164,ultra-high
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,3.4082399653118496,3.0277043793994753,-0.38053558591237424,0.38053558591237424,ultra-high
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,3.326335860928751,3.0277043793994753,-0.2986314815292759,0.2986314815292759,ultra-high
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,3.1583624920952498,3.0277043793994753,-0.13065811269577443,0.13065811269577443,ultra-high
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,2.9876662649262746,3.0277043793994753,0.040038114473200714,0.040038114473200714,mid
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,2.957607287060095,3.0277043793994753,0.07009709233938022,0.07009709233938022,mid
+N2,MLP,PIM-HMI-Trip,Other/one-off,novel,2.905256048748451,3.0277043793994753,0.12244833065102423,0.12244833065102423,mid
+N2,MLP,PIM-TFM-BTrip,Other/one-off,novel,3.2624510897304293,2.612560468553738,-0.6498906211766915,0.6498906211766915,ultra-high
+N2,MLP,PIM-TFM-BTrip,Other/one-off,novel,3.037426497940624,2.612560468553738,-0.424866029386886,0.424866029386886,ultra-high
+N2,MLP,PIM-TFM-BTrip,Other/one-off,novel,2.942008053022313,2.612560468553738,-0.32944758446857536,0.32944758446857536,mid
+N2,MLP,PIM-TFM-BTrip,Other/one-off,novel,2.8981764834976764,2.612560468553738,-0.2856160149439386,0.2856160149439386,mid
+N2,MLP,PIM-TFM-BTrip,Other/one-off,novel,2.858537197569639,2.612560468553738,-0.24597672901590117,0.24597672901590117,mid
+N2,MLP,PIM-DTFM-BTrip,Other/one-off,novel,3.4771212547196626,2.6523562850083935,-0.8247649697112691,0.8247649697112691,ultra-high
+N2,MLP,PIM-DTFM-BTrip,Other/one-off,novel,3.255272505103306,2.6523562850083935,-0.6029162200949125,0.6029162200949125,ultra-high
+N2,MLP,PIM-DTFM-BTrip,Other/one-off,novel,3.113943352306837,2.6523562850083935,-0.46158706729844345,0.46158706729844345,ultra-high
+N2,MLP,PIM-DTFM-BTrip,Other/one-off,novel,2.936513742478893,2.6523562850083935,-0.2841574574704997,0.2841574574704997,mid
+N2,MLP,PIM-DTFM-BTrip,Other/one-off,novel,2.869818207979328,2.6523562850083935,-0.21746192297093447,0.21746192297093447,mid
+N2,MLP,PIM-DM-BTrip,Other/one-off,novel,3.0086001717619175,2.5567306468334117,-0.45186952492850585,0.45186952492850585,mid
+N2,MLP,PIM-DM-BTrip,Other/one-off,novel,2.7168377232995247,2.5567306468334117,-0.160107076466113,0.160107076466113,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.884795363948981,0.016641692237714945,-0.868153671711266,0.868153671711266,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8825245379548805,0.016641692237714945,-0.8658828457171656,0.8658828457171656,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8813846567705729,0.016641692237714945,-0.8647429645328579,0.8647429645328579,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8796692056320535,0.016641692237714945,-0.8630275133943386,0.8630275133943386,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8779469516291882,0.016641692237714945,-0.8613052593914733,0.8613052593914733,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.8779469516291882,0.016641692237714945,-0.8613052593914733,0.8613052593914733,mid
+N2,MLP,PIM-polyimide ionene,"Polyimide (6FDA/other, non-PIM)",novel,0.877371345869774,0.016641692237714945,-0.8607296536320591,0.8607296536320591,mid
+N2,MLP,"Troger's base polymer (TB, uncrosslinked)",Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.0214373964670898,1.2482872630510709,0.2268498665839811,0.2268498665839811,mid
+N2,MLP,TB crosslinked 2.5wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,1.1044188206475947,1.2482872630510709,0.14386844240347618,0.14386844240347618,mid
+N2,MLP,TB crosslinked 5.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.7778616241762419,1.2482872630510709,0.4704256388748289,0.4704256388748289,mid
+N2,MLP,TB crosslinked 10.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.33162971762993226,1.2482872630510709,0.9166575454211385,0.9166575454211385,mid
+N2,MLP,TB crosslinked 15.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.25527250510330607,1.2482872630510709,0.9930147579477648,0.9930147579477648,low
+N2,MLP,TB crosslinked 10.0wt%,Troger's base ladder (incl. TB-containing blends/crosslinked networks),novel,0.490379920003179,1.2482872630510709,0.7579073430478919,0.7579073430478919,mid
+N2,MLP,CANAL-Me-Me2F,CANAL ladder,novel,2.568201724066995,1.3986385235282068,-1.1695632005387882,1.1695632005387882,mid
+N2,MLP,CANAL-Me-Me2F,CANAL ladder,novel,1.5563025007672873,1.3986385235282068,-0.15766397723908043,0.15766397723908043,mid
+N2,MLP,CANAL-Me-Me2F,CANAL ladder,novel,1.255272505103306,1.3986385235282068,0.14336601842490082,0.14336601842490082,mid
+N2,MLP,CANAL-Me-S5F,CANAL ladder,novel,2.342422680822206,1.4373611032525926,-0.9050615775696136,0.9050615775696136,mid
+N2,MLP,CANAL-Me-S5F,CANAL ladder,novel,1.4913616938342726,1.4373611032525926,-0.05400059058168005,0.05400059058168005,mid
+N2,MLP,CANAL-Me-S5F,CANAL ladder,novel,1.1846914308175989,1.4373611032525926,0.2526696724349937,0.2526696724349937,mid
+N2,MLP,CANAL-Me-S6F,CANAL ladder,novel,2.271841606536499,1.4328639955919518,-0.8389776109445473,0.8389776109445473,mid
+N2,MLP,CANAL-Me-S6F,CANAL ladder,novel,2.3502480183341627,1.4328639955919518,-0.917384022742211,0.917384022742211,mid
+N2,MLP,CANAL-Me-S6F,CANAL ladder,novel,1.3384564936046048,1.4328639955919518,0.09440750198734693,0.09440750198734693,mid
+N2,MLP,CANAL-Me-DHP,CANAL ladder,novel,2.369215857410143,1.3515953174687232,-1.0176205399414198,1.0176205399414198,mid
+N2,MLP,CANAL-Me-DHP,CANAL ladder,novel,1.2068258760318498,1.3515953174687232,0.14476944143687343,0.14476944143687343,mid
+N2,MLP,CANAL-Me-DHP,CANAL ladder,novel,0.414973347970818,1.3515953174687232,0.9366219694979052,0.9366219694979052,mid
+N2,MLP,PI-Blend-3 (20wt% PIM-6FDA-OH + 80wt% 6FDA-DABA),"Polyimide (6FDA/other, non-PIM)",novel,-0.6777807052660807,0.7366348457294578,1.4144155509955385,1.4144155509955385,low
+N2,MLP,6FDA-DABA,"Polyimide (6FDA/other, non-PIM)",novel,-0.3726341434072674,0.5462561415248675,0.9188902849321349,0.9188902849321349,low
+N2,MLP,PIM-6FDA,"Polyimide (6FDA/other, non-PIM)",novel,0.6219029608912305,1.8397643592659374,1.2178613983747069,1.2178613983747069,mid
+N2,MLP,PI-Blend-1 (80wt% PIM-6FDA-OH + 20wt% 6FDA-DABA),"Polyimide (6FDA/other, non-PIM)",novel,0.5286596452349899,1.3064896329104316,0.7778299876754418,0.7778299876754418,mid
+N2,MLP,PI-Blend-2,"Polyimide (6FDA/other, non-PIM)",novel,-0.2247537402597636,1.0276216721372635,1.2523754123970272,1.2523754123970272,low
+N2,MLP,PI-Blend-4,"Polyimide (6FDA/other, non-PIM)",novel,0.4915017662373264,1.583386803288869,1.0918850370515425,1.0918850370515425,mid
+N2,MLP,PI-Blend-5,"Polyimide (6FDA/other, non-PIM)",novel,-0.4596705252091263,0.7996544700607073,1.2593249952698335,1.2593249952698335,low
+N2,MLP,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0,2.5595490986708893,-0.4404509013291107,0.4404509013291107,mid
+N2,MLP,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.7041505168397992,2.5595490986708893,-0.14460141816890992,0.14460141816890992,mid
+N2,MLP,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6053050461411096,2.5595490986708893,-0.04575594747022027,0.04575594747022027,mid
+N2,MLP,PIM-DBMP0.1,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.591064607026499,2.5595490986708893,-0.03151550835560979,0.03151550835560979,mid
+N2,MLP,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0718820073061255,2.465382531942589,-0.6064994753635364,0.6064994753635364,ultra-high
+N2,MLP,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.81424759573192,2.465382531942589,-0.34886506378933113,0.34886506378933113,mid
+N2,MLP,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.8055008581584002,2.465382531942589,-0.3401183262158112,0.3401183262158112,mid
+N2,MLP,PIM-DBMP0.25,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6580113966571126,2.465382531942589,-0.19262886471452356,0.19262886471452356,mid
+N2,MLP,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.0827853703164503,2.313648802291385,-0.7691365680250652,0.7691365680250652,ultra-high
+N2,MLP,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.699837725867246,2.313648802291385,-0.3861889235758609,0.3861889235758609,mid
+N2,MLP,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.7015679850559273,2.313648802291385,-0.3879191827645423,0.3879191827645423,mid
+N2,MLP,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.6020599913279625,2.313648802291385,-0.2884111890365775,0.2884111890365775,mid
+N2,MLP,PIM-DBMP0.5,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.61066016308988,2.313648802291385,-0.297011360798495,0.297011360798495,mid
+N2,MLP,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.9175055095525466,2.1778359007419437,-0.739669608810603,0.739669608810603,mid
+N2,MLP,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.586587304671755,2.1778359007419437,-0.40875140392981146,0.40875140392981146,mid
+N2,MLP,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.499687082618404,2.1778359007419437,-0.3218511818764602,0.3218511818764602,mid
+N2,MLP,PIM-DBMP0.75,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.3783979009481375,2.1778359007419437,-0.20056200020619386,0.20056200020619386,mid
+N2,MLP,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,2.0253058652647704,1.6322738930958771,-0.3930319721688933,0.3930319721688933,mid
+N2,MLP,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.9242792860618816,1.6322738930958771,-0.2920053929660045,0.2920053929660045,mid
+N2,MLP,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.8573324964312685,1.6322738930958771,-0.2250586033353914,0.2250586033353914,mid
+N2,MLP,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.8864907251724818,1.6322738930958771,-0.2542168320766047,0.2542168320766047,mid
+N2,MLP,PIM-DBMP-AO,PIM/ladder (dioxin-dicyanobenzene),novel,1.6232492903979006,1.6322738930958771,0.009024602697976558,0.009024602697976558,mid
+N2,MLP,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.4329692908744058,0.4940084573834668,-0.938960833490939,0.938960833490939,mid
+N2,MLP,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.3944516808262164,0.4940084573834668,-0.9004432234427495,0.9004432234427495,mid
+N2,MLP,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.2576785748691846,0.4940084573834668,-0.7636701174857177,0.7636701174857177,mid
+N2,MLP,PI-Im-COOH-450-2,"Polyimide (6FDA/other, non-PIM)",novel,1.2405492482825997,0.4940084573834668,-0.7465407908991328,0.7465407908991328,mid
+N2,MLP,TZPIM-50 (water-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.110589710299249,3.037636238568143,0.9270465282688942,0.9270465282688942,mid
+N2,MLP,TZPIM-50 (methanol-treated),PIM/ladder (dioxin-dicyanobenzene),novel,2.2833012287035497,3.037636238568143,0.7543350098645933,0.7543350098645933,mid
+N2,MLP,PIM-1-IL1,PIM/ladder (dioxin-dicyanobenzene),novel,1.5563025007672873,2.761214213182993,1.2049117124157056,1.2049117124157056,mid
+N2,MLP,PIM-1-IL2,PIM/ladder (dioxin-dicyanobenzene),novel,1.5440680443502757,2.881821457349351,1.3377534129990751,1.3377534129990751,mid
+N2,MLP,PIM-1-IL3,PIM/ladder (dioxin-dicyanobenzene),novel,1.3617278360175928,2.655036329411092,1.2933084933934993,1.2933084933934993,mid
+N2,MLP,PIM-SBI-Trip,PIM/ladder (dioxin-dicyanobenzene),novel,3.364550995353972,2.574143077280345,-0.790407918073627,0.790407918073627,ultra-high
+N2,MLP,PIM-SBI-Trip,PIM/ladder (dioxin-dicyanobenzene),novel,2.673020907128896,2.574143077280345,-0.09887782984855109,0.09887782984855109,mid
+N2,MLP,PIM-1/SBI-Trip copolymer,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,3.1132746924643504,2.56121167837472,-0.5520630140896303,0.5520630140896303,ultra-high
+N2,MLP,PIM-1/SBI-Trip copolymer,PIM/ladder (dioxin-dicyanobenzene),partial_duplicate,2.5289167002776547,2.56121167837472,0.032294978097065385,0.032294978097065385,mid
+N2,MLP,PIM-t-BOC,PIM/ladder (dioxin-dicyanobenzene),novel,0.5563025007672873,1.438978455725747,0.8826759549584597,0.8826759549584597,mid
+N2,MLP,LDPE,Commercial/commodity (incl. PBI-derived),novel,-0.19111413264018787,-0.20701689093514236,-0.015902758294954494,0.015902758294954494,low
+N2,MLP,UHMWPE,Commercial/commodity (incl. PBI-derived),novel,-0.3595185630295782,-0.20701689093514242,0.15250167209443577,0.15250167209443577,low
+N2,MLP,HDPE,Commercial/commodity (incl. PBI-derived),novel,-0.6161846340195687,-0.20701689093514242,0.40916774308442627,0.40916774308442627,low
 CO2,GradientBoosting,PIM-2 (freshly methanol-treated),PIM/ladder (dioxin-dicyanobenzene),novel,3.8195439355418688,3.6443783096510556,-0.1751656258908132,0.1751656258908132,mid
 CO2,GradientBoosting,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,3.428134794028789,3.6443783096510556,0.21624351562226662,0.21624351562226662,mid
 CO2,GradientBoosting,PIM-2 (stabilized),PIM/ladder (dioxin-dicyanobenzene),novel,3.4668676203541096,3.6443783096510556,0.17751068929694602,0.17751068929694602,mid

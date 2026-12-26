@@ -1,0 +1,46 @@
+{
+  "CO2_CH4": {
+    "n": 171,
+    "model_A": "GradientBoosting",
+    "model_B": "MLP",
+    "R2_log_selectivity": -9.619725633665913,
+    "MAE_log_selectivity": 0.7046382395343648,
+    "spearman_rho": -0.05812916682446821,
+    "spearman_p": 0.45012836788125077,
+    "top_decile_k": 18,
+    "top_decile_hit_rate": 0.05555555555555555
+  },
+  "CO2_N2": {
+    "n": 171,
+    "model_A": "GradientBoosting",
+    "model_B": "MLP",
+    "R2_log_selectivity": -14.615975263289728,
+    "MAE_log_selectivity": 0.5219861992895769,
+    "spearman_rho": 0.17987433698512711,
+    "spearman_p": 0.018565409431634046,
+    "top_decile_k": 18,
+    "top_decile_hit_rate": 0.3888888888888889
+  },
+  "O2_N2": {
+    "n": 158,
+    "model_A": "Ridge",
+    "model_B": "MLP",
+    "R2_log_selectivity": -12.492321124428953,
+    "MAE_log_selectivity": 0.46599777566783557,
+    "spearman_rho": 0.07883886537102604,
+    "spearman_p": 0.32479405654973936,
+    "top_decile_k": 16,
+    "top_decile_hit_rate": 0.1875
+  },
+  "H2_CO2": {
+    "n": 150,
+    "model_A": "PLS",
+    "model_B": "GradientBoosting",
+    "R2_log_selectivity": -1.8019946333268049,
+    "MAE_log_selectivity": 0.4767302689276131,
+    "spearman_rho": 0.695541119296416,
+    "spearman_p": 5.25595497631585e-23,
+    "top_decile_k": 15,
+    "top_decile_hit_rate": 0.06666666666666667
+  }
+}

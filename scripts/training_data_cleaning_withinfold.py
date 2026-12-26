@@ -1,5 +1,5 @@
 """
-The original training_data_cleaning.py
+V1-round fix (Major Comment 12, second half): the original training_data_cleaning.py
 flagged high-leverage/high-residual Dataset A rows ONCE, using leverage computed from
 ALL training rows and residuals from a single global 5-fold CV, THEN evaluated
 "after-cleaning" CV performance by re-splitting the already-cleaned data. Because the
@@ -34,7 +34,7 @@ from benchmark_models import MODELS, GASES, metrics, load_fing
 
 BEST_MODEL_PER_GAS = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 PCA_COMPONENTS = 20
 

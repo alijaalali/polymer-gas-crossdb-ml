@@ -1,0 +1,44 @@
+{
+  "He": {
+    "model": "PLS",
+    "pct_flagged_avg_within_fold": 8.601502785334887,
+    "original_before_cv_mean_of_folds_R2": 0.751722291236972,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.8413445762309614,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.7217656517860271
+  },
+  "H2": {
+    "model": "PLS",
+    "pct_flagged_avg_within_fold": 7.59697477681182,
+    "original_before_cv_mean_of_folds_R2": 0.8372631362294978,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.8584202894632016,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.8262496512855435
+  },
+  "O2": {
+    "model": "Ridge",
+    "pct_flagged_avg_within_fold": 9.668425142109353,
+    "original_before_cv_mean_of_folds_R2": 0.7759589312173606,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.8598024316658837,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.7785654527398957
+  },
+  "N2": {
+    "model": "MLP",
+    "pct_flagged_avg_within_fold": 9.346079109442414,
+    "original_before_cv_mean_of_folds_R2": 0.7471632561135013,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.8040532486852404,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.7644111153850067
+  },
+  "CO2": {
+    "model": "GradientBoosting",
+    "pct_flagged_avg_within_fold": 9.284032030146019,
+    "original_before_cv_mean_of_folds_R2": 0.7328404562917614,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.8202989343527823,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.6796613002529659
+  },
+  "CH4": {
+    "model": "MLP",
+    "pct_flagged_avg_within_fold": 7.441012757992217,
+    "original_before_cv_mean_of_folds_R2": 0.8152764005779801,
+    "original_after_cv_mean_of_folds_R2_global_cleaning": 0.828204575818868,
+    "corrected_after_cv_mean_of_folds_R2_within_fold_cleaning": 0.8097081760375037
+  }
+}

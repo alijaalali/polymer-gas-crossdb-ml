@@ -62,21 +62,21 @@
   "N2": [
     {
       "Name": "PBI (Celazole)",
-      "abs_residual": 2.8394822436871627,
+      "abs_residual": 2.7637041646879226,
       "y_true_log10": -2.6989700043360187,
-      "y_pred_log10": 0.14051223935114393
+      "y_pred_log10": 0.06473416035190388
     },
     {
       "Name": "PBI (Celazole)",
-      "abs_residual": 2.8394822436871627,
+      "abs_residual": 2.7637041646879226,
       "y_true_log10": -2.6989700043360187,
-      "y_pred_log10": 0.14051223935114393
+      "y_pred_log10": 0.06473416035190388
     },
     {
-      "Name": "TTA-75",
-      "abs_residual": 2.57707824747366,
-      "y_true_log10": 2.576341350205793,
-      "y_pred_log10": -0.0007368972678671703
+      "Name": "XPIM-BM/TB(250C-10h)-measuredAtMinus20C",
+      "abs_residual": 2.559654067993539,
+      "y_true_log10": -0.8538719643217619,
+      "y_pred_log10": 1.7057821036717769
     }
   ],
   "CO2": [

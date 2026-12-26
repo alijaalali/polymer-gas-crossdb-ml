@@ -1,5 +1,5 @@
 """
-Sensitivity check: rerun the main fingerprint
+Major Comment 1 / 8 sensitivity check (V1 round): rerun the main fingerprint
 benchmark restricted to the 152 purely Novel holdout entries only (excluding
 both the 11 fully_duplicate AND the 31 partial_duplicate blend/copolymer
 entries), and compare against the main 183-row result, to test whether the

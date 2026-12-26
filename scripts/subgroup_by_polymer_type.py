@@ -1,5 +1,5 @@
 """
-Gas permeability depends on more than repeat-unit
+Major Comment 6 (V1 round): gas permeability depends on more than repeat-unit
 structure (aging, thermal/solvent treatment, crosslinking, molecular weight,
 feed conditions). Report separate benchmarks for (1) neat, structurally-defined
 polymers, (2) blends/copolymers, and (3) crosslinked/thermally-modified/
@@ -16,7 +16,7 @@ from benchmark_models import MODELS, GASES, metrics, load_fing
 
 BEST_MODEL_PER_GAS = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 
 

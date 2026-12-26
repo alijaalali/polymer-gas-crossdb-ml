@@ -1,0 +1,250 @@
+{
+  "prospective_vs_retrospective": {
+    "He": {
+      "prospective_model": "SVR",
+      "prospective_cv_r2": 0.8119949115245462,
+      "prospective_holdout_r2": 0.2609824826485383,
+      "prospective_holdout_r2_ci": [
+        -0.37165962391910157,
+        0.49515359856437763
+      ],
+      "retrospective_model": "PLS",
+      "retrospective_holdout_r2": 0.7968412944495835
+    },
+    "H2": {
+      "prospective_model": "CatBoost",
+      "prospective_cv_r2": 0.8675535422671204,
+      "prospective_holdout_r2": 0.1939009074705439,
+      "prospective_holdout_r2_ci": [
+        -0.4299932932937366,
+        0.27430621443024306
+      ],
+      "retrospective_model": "PLS",
+      "retrospective_holdout_r2": 0.4865307342289612
+    },
+    "O2": {
+      "prospective_model": "SVR",
+      "prospective_cv_r2": 0.7940326513475912,
+      "prospective_holdout_r2": -0.04574842089045972,
+      "prospective_holdout_r2_ci": [
+        -0.6171595238660035,
+        0.11332014080382989
+      ],
+      "retrospective_model": "Ridge",
+      "retrospective_holdout_r2": 0.5827016690927527
+    },
+    "N2": {
+      "prospective_model": "CatBoost",
+      "prospective_cv_r2": 0.7879397715275527,
+      "prospective_holdout_r2": 0.42566796297712617,
+      "prospective_holdout_r2_ci": [
+        0.18386499987751687,
+        0.5294389988967511
+      ],
+      "retrospective_model": "MLP",
+      "retrospective_holdout_r2": 0.47739217250604715
+    },
+    "CO2": {
+      "prospective_model": "Ridge",
+      "prospective_cv_r2": 0.7707429205495393,
+      "prospective_holdout_r2": 0.1351231551320624,
+      "prospective_holdout_r2_ci": [
+        -0.18946204918383436,
+        0.36976565071476514
+      ],
+      "retrospective_model": "GradientBoosting",
+      "retrospective_holdout_r2": 0.262773229561055
+    },
+    "CH4": {
+      "prospective_model": "SVR",
+      "prospective_cv_r2": 0.8516473636344866,
+      "prospective_holdout_r2": 0.25593820011624235,
+      "prospective_holdout_r2_ci": [
+        0.16074046418665144,
+        0.3206358234702207
+      ],
+      "retrospective_model": "MLP",
+      "retrospective_holdout_r2": 0.4648787778761845
+    }
+  },
+  "grouped_cv": {
+    "He": {
+      "model": "PLS",
+      "polymer_identity_grouped_r2": 0.605105474922188,
+      "n_unique_polymers": 166,
+      "chemical_cluster_grouped_r2": 0.555084331869099,
+      "n_chemical_clusters": 89
+    },
+    "H2": {
+      "model": "PLS",
+      "polymer_identity_grouped_r2": 0.7317466138532583,
+      "n_unique_polymers": 160,
+      "chemical_cluster_grouped_r2": 0.6195195914737466,
+      "n_chemical_clusters": 90
+    },
+    "O2": {
+      "model": "Ridge",
+      "polymer_identity_grouped_r2": 0.6120495820090465,
+      "n_unique_polymers": 314,
+      "chemical_cluster_grouped_r2": 0.5397811947670352,
+      "n_chemical_clusters": 151
+    },
+    "N2": {
+      "model": "MLP",
+      "polymer_identity_grouped_r2": 0.6623325918155238,
+      "n_unique_polymers": 212,
+      "chemical_cluster_grouped_r2": 0.5972139043928276,
+      "n_chemical_clusters": 115
+    },
+    "CO2": {
+      "model": "GradientBoosting",
+      "polymer_identity_grouped_r2": 0.6182052689934869,
+      "n_unique_polymers": 252,
+      "chemical_cluster_grouped_r2": 0.4229144611165575,
+      "n_chemical_clusters": 129
+    },
+    "CH4": {
+      "model": "MLP",
+      "polymer_identity_grouped_r2": 0.6650148179255565,
+      "n_unique_polymers": 148,
+      "chemical_cluster_grouped_r2": 0.5449329603216747,
+      "n_chemical_clusters": 77
+    }
+  },
+  "publication_weighting": {
+    "He": {
+      "model": "PLS",
+      "row_weighted_r2": 0.7968412944495835,
+      "row_weighted_mae": 0.2908474586351744,
+      "publication_weighted_mae": 0.21181553869228,
+      "polymer_weighted_mae": 0.25741829403350314,
+      "n_publications": 8,
+      "n_unique_polymers_holdout": 30,
+      "effective_n_independent_sources": 4.011128775834657,
+      "leave_one_pub_out_r2_range": [
+        0.6421554406604901,
+        0.8408861703356599
+      ]
+    },
+    "H2": {
+      "model": "PLS",
+      "row_weighted_r2": 0.4865307342289612,
+      "row_weighted_mae": 0.45278422650868505,
+      "publication_weighted_mae": 0.5216254702687029,
+      "polymer_weighted_mae": 0.44076559882049454,
+      "n_publications": 16,
+      "n_unique_polymers_holdout": 78,
+      "effective_n_independent_sources": 6.7911227154047005,
+      "leave_one_pub_out_r2_range": [
+        0.34248401187635447,
+        0.6768804096350183
+      ]
+    },
+    "O2": {
+      "model": "Ridge",
+      "row_weighted_r2": 0.5827016690927527,
+      "row_weighted_mae": 0.49394414800693953,
+      "publication_weighted_mae": 0.49117998095873827,
+      "polymer_weighted_mae": 0.5463951535281709,
+      "n_publications": 13,
+      "n_unique_polymers_holdout": 84,
+      "effective_n_independent_sources": 7.088018171493467,
+      "leave_one_pub_out_r2_range": [
+        0.4509802494027867,
+        0.667980649649461
+      ]
+    },
+    "N2": {
+      "model": "MLP",
+      "row_weighted_r2": 0.47739217250604715,
+      "row_weighted_mae": 0.6385366865505583,
+      "publication_weighted_mae": 0.7275827844052145,
+      "polymer_weighted_mae": 0.6998275544896273,
+      "n_publications": 17,
+      "n_unique_polymers_holdout": 89,
+      "effective_n_independent_sources": 8.400665926748056,
+      "leave_one_pub_out_r2_range": [
+        0.29891501997271375,
+        0.5663415654147104
+      ]
+    },
+    "CO2": {
+      "model": "GradientBoosting",
+      "row_weighted_r2": 0.262773229561055,
+      "row_weighted_mae": 0.7041345112540696,
+      "publication_weighted_mae": 0.7466971768720707,
+      "polymer_weighted_mae": 0.7053358660197392,
+      "n_publications": 20,
+      "n_unique_polymers_holdout": 95,
+      "effective_n_independent_sources": 8.945334069574821,
+      "leave_one_pub_out_r2_range": [
+        0.004621172144424923,
+        0.5488368092005823
+      ]
+    },
+    "CH4": {
+      "model": "MLP",
+      "row_weighted_r2": 0.4648787778761845,
+      "row_weighted_mae": 0.6827151727672324,
+      "publication_weighted_mae": 0.7522909835893514,
+      "polymer_weighted_mae": 0.8125535998269612,
+      "n_publications": 16,
+      "n_unique_polymers_holdout": 87,
+      "effective_n_independent_sources": 8.183879093198993,
+      "leave_one_pub_out_r2_range": [
+        0.299421153418582,
+        0.6161647385373329
+      ]
+    }
+  },
+  "external_source_bootstrap": {
+    "He": {
+      "model": "PLS",
+      "point_r2": 0.7968412944495835,
+      "external_source_bootstrap_ci": [
+        0.15784607814092608,
+        0.9495627819222593
+      ]
+    },
+    "H2": {
+      "model": "PLS",
+      "point_r2": 0.4865307342289612,
+      "external_source_bootstrap_ci": [
+        -0.37044510832658817,
+        0.7888902116416593
+      ]
+    },
+    "O2": {
+      "model": "Ridge",
+      "point_r2": 0.5827016690927527,
+      "external_source_bootstrap_ci": [
+        0.08929836521841206,
+        0.7906223293445508
+      ]
+    },
+    "N2": {
+      "model": "MLP",
+      "point_r2": 0.47739217250604715,
+      "external_source_bootstrap_ci": [
+        -0.23944224961382507,
+        0.6994127283884559
+      ]
+    },
+    "CO2": {
+      "model": "GradientBoosting",
+      "point_r2": 0.262773229561055,
+      "external_source_bootstrap_ci": [
+        -0.9909243056911513,
+        0.684325815197771
+      ]
+    },
+    "CH4": {
+      "model": "MLP",
+      "point_r2": 0.4648787778761845,
+      "external_source_bootstrap_ci": [
+        -0.12435434141525283,
+        0.7093637008957102
+      ]
+    }
+  }
+}

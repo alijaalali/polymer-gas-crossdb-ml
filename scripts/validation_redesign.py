@@ -32,7 +32,7 @@ from benchmark_models import MODELS, GASES, metrics, load_fing
 
 BEST_MODEL_PER_GAS_RETROSPECTIVE = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 N_BOOT = 2000
 

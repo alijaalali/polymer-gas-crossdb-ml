@@ -24,7 +24,7 @@ from benchmark_models import MODELS, GASES, metrics, load_fing
 
 BEST_MODEL_PER_GAS = {
     'He': 'PLS', 'H2': 'PLS', 'O2': 'Ridge',
-    'N2': 'GradientBoosting', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
+    'N2': 'MLP', 'CO2': 'GradientBoosting', 'CH4': 'MLP',
 }
 PAIRS = [('CO2', 'CH4'), ('CO2', 'N2'), ('O2', 'N2'), ('H2', 'CO2')]
 
