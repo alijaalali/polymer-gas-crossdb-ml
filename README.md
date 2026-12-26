@@ -97,6 +97,13 @@ Run in roughly this order (each script reads from and writes to `data/`):
     message-passing graph neural network in plain PyTorch operating
     directly on repeat-unit atomic connectivity, trained and evaluated
     under the same protocol as the eighteen base models.
+19. `prospective_full_reanalysis.py` -- redoes the applicability-domain
+    diagnostic, material-type stratification, both external-dataset
+    evaluations, and the selectivity analysis using each gas's prospective
+    (Dataset-A-CV-selected) model instead of the retrospective
+    (best-holdout-score) model used everywhere else, as a parallel
+    comparison. The prospective model per gas is read from
+    `validation_redesign.py`'s own output rather than hardcoded.
 
 ## Software
 
